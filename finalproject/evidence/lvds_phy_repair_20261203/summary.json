@@ -1,0 +1,174 @@
+{
+  "hardware_evidence": false,
+  "target_board_signoff": false,
+  "device": "xc7s50csga324-1",
+  "vivado": "2022.2",
+  "external_input_min_ns": -0.6,
+  "external_input_max_ns": 0.6,
+  "idelay_modeled_count": 0,
+  "results": [
+    {
+      "topology": "direct",
+      "phase_zero": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": -2.524,
+        "hold_slack_ns": 0.641
+      },
+      "best_balanced": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": -2.524,
+        "hold_slack_ns": 0.641
+      },
+      "both_pass_count": 0,
+      "csv_sha256": "9d3a50c3769a7e267748523f8d6faa29dd426acc4d83413a7bbe8cae84ba228f"
+    },
+    {
+      "topology": "bufh",
+      "phase_zero": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": 1.77,
+        "hold_slack_ns": -2.739
+      },
+      "best_balanced": {
+        "serial_phase_deg": 11.25,
+        "divided_phase_deg": 3.75,
+        "setup_slack_ns": -0.183,
+        "hold_slack_ns": -0.786
+      },
+      "both_pass_count": 0,
+      "csv_sha256": "b2ab923c365483f92dcb6c9d273afc9c1fb9d918c6c355fda9d37b87613cde39"
+    },
+    {
+      "topology": "bufr",
+      "phase_zero": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": 1.49,
+        "hold_slack_ns": -1.987
+      },
+      "best_balanced": {
+        "serial_phase_deg": 33.75,
+        "divided_phase_deg": 11.25,
+        "setup_slack_ns": -0.203,
+        "hold_slack_ns": -0.294
+      },
+      "both_pass_count": 0,
+      "csv_sha256": "305b2d7eeaec86014e5432bc9b30446364b213eff6b4089ab709beb781572095"
+    },
+    {
+      "topology": "regional",
+      "phase_zero": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": -3.155,
+        "hold_slack_ns": 1.08
+      },
+      "best_balanced": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": -3.155,
+        "hold_slack_ns": 1.08
+      },
+      "both_pass_count": 0,
+      "csv_sha256": "b15ddcb86e274e5bf89669e08ae132f46f6780fe95ec2a670d13e16dbe90bcb1"
+    },
+    {
+      "topology": "regional_fb",
+      "phase_zero": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": -2.107,
+        "hold_slack_ns": 0.603
+      },
+      "best_balanced": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": -2.107,
+        "hold_slack_ns": 0.603
+      },
+      "both_pass_count": 0,
+      "csv_sha256": "3d005f53f9a31c7b6e21bb0c630a51b645a8a0bf64e291f43e6e686de1a29f48"
+    },
+    {
+      "topology": "internal",
+      "phase_zero": {
+        "serial_phase_deg": 0.0,
+        "divided_phase_deg": 0.0,
+        "setup_slack_ns": 2.344,
+        "hold_slack_ns": -4.3
+      },
+      "best_balanced": {
+        "serial_phase_deg": 11.25,
+        "divided_phase_deg": 3.75,
+        "setup_slack_ns": 0.391,
+        "hold_slack_ns": -2.347
+      },
+      "both_pass_count": 0,
+      "csv_sha256": "f28299d55cdaabcacabcb7ed7539eb6eb46699b8e187f0354c10bf13ee0aaa83"
+    }
+  ],
+  "selected_publication_files": [
+    "bufh/mmcm_probe.log",
+    "bufh/mmcm_probe.tcl",
+    "bufh/mmcm_probe.v",
+    "bufh/phase0_clocks.rpt",
+    "bufh/phase0_max.rpt",
+    "bufh/phase0_min.rpt",
+    "bufh/phase1_clocks.rpt",
+    "bufh/phase1_max.rpt",
+    "bufh/phase1_min.rpt",
+    "bufh/phase_model_sweep.csv",
+    "bufh/probe_drc.rpt",
+    "bufr/mmcm_probe.log",
+    "bufr/mmcm_probe.tcl",
+    "bufr/mmcm_probe.v",
+    "bufr/phase0_clocks.rpt",
+    "bufr/phase0_max.rpt",
+    "bufr/phase0_min.rpt",
+    "bufr/phase3_clocks.rpt",
+    "bufr/phase3_max.rpt",
+    "bufr/phase3_min.rpt",
+    "bufr/phase_model_sweep.csv",
+    "bufr/probe_drc.rpt",
+    "internal/mmcm_probe.log",
+    "internal/mmcm_probe.tcl",
+    "internal/mmcm_probe.v",
+    "internal/phase0_clocks.rpt",
+    "internal/phase0_max.rpt",
+    "internal/phase0_min.rpt",
+    "internal/phase1_clocks.rpt",
+    "internal/phase1_max.rpt",
+    "internal/phase1_min.rpt",
+    "internal/phase_model_sweep.csv",
+    "internal/probe_drc.rpt",
+    "mmcm_probe.log",
+    "mmcm_probe.tcl",
+    "mmcm_probe.v",
+    "phase0_clocks.rpt",
+    "phase0_max.rpt",
+    "phase0_min.rpt",
+    "phase_model_sweep.csv",
+    "probe_drc.rpt",
+    "regional/mmcm_probe.log",
+    "regional/mmcm_probe.tcl",
+    "regional/mmcm_probe.v",
+    "regional/phase0_clocks.rpt",
+    "regional/phase0_max.rpt",
+    "regional/phase0_min.rpt",
+    "regional/phase_model_sweep.csv",
+    "regional/probe_drc.rpt",
+    "regional_fb/mmcm_probe.log",
+    "regional_fb/mmcm_probe.tcl",
+    "regional_fb/mmcm_probe.v",
+    "regional_fb/phase0_clocks.rpt",
+    "regional_fb/phase0_max.rpt",
+    "regional_fb/phase0_min.rpt",
+    "regional_fb/phase_model_sweep.csv",
+    "regional_fb/probe_drc.rpt",
+    "summarize_probes.py",
+    "summary.json"
+  ]
+}

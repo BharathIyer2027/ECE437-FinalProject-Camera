@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v" into library work
+INFO: [VRFC 10-311] analyzing module I2C_Master
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Transmit.v" into library work
+INFO: [VRFC 10-311] analyzing module I2C_Transmit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/i2c_slave_model.v" into library work
+INFO: [VRFC 10-311] analyzing module i2c_slave_model
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_i2c_transmit.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_i2c_transmit

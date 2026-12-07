@@ -1,0 +1,122 @@
+{
+  "hardware_evidence": false,
+  "target_board_timing_closed": false,
+  "remaining_blocker": "Serial-input hold/model; target Artix-7 part unavailable locally",
+  "changed_files": [
+    "hdl/CMV300_LvdsDeskew.v",
+    "sim/tb_lvds_deskew.sv",
+    "build.py",
+    "vivado/build.tcl",
+    "vivado/report_lvds_timing.tcl",
+    "vivado/inspect_lvds_run.tcl",
+    "tests/test_timing_guard.tcl",
+    "FINAL_PROJECT_LEARNING_NOTES.md",
+    "LVDS_DEBUG_NOTES.md",
+    "python/part1_camera.py",
+    "part1.py",
+    "tests/test_lvds_calibration.py",
+    "vivado/sweep_lvds_timing.tcl"
+  ],
+  "rtl_suites": [
+    {
+      "suite": "align",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [
+        "build.py: only target preflight required-file list added report helper"
+      ],
+      "evidence": "build/sim/align/20261203T172001_491825Z_f56494/result.json",
+      "result": [
+        "RESULT: ALL PASS - word alignment, all 12 offsets on data/control patterns, 12846 checks, 2232 decoded words"
+      ]
+    },
+    {
+      "suite": "capture",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [
+        "build.py: only target preflight required-file list added report helper"
+      ],
+      "evidence": "build/sim/capture/20261203T172013_633384Z_ce715d/result.json",
+      "result": [
+        "RESULT: ALL PASS - LVDS capture, 422601 checks, 81687 payloads, 4 EOF tokens"
+      ]
+    },
+    {
+      "suite": "deskew",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [
+        "build.py: only target preflight required-file list added report helper"
+      ],
+      "evidence": "build/sim/deskew/20261203T172027_130800Z_5c20f7/result.json",
+      "result": [
+        "RESULT: ALL PASS (5232 lane comparisons, 0 errors; 1049102 arithmetic/state checks, 1048576 offset vectors)"
+      ]
+    },
+    {
+      "suite": "metadata",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [
+        "build.py: only target preflight required-file list added report helper"
+      ],
+      "evidence": "build/sim/metadata/20261203T172141_497525Z_306e00/result.json",
+      "result": [
+        "RESULT: ALL PASS (1200 record-word checks; overflow latch tested)"
+      ]
+    },
+    {
+      "suite": "sequence",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [],
+      "evidence": "build/sim/sequence/20261203T172236_934103Z_7e8e65/result.json",
+      "result": [
+        "RESULT: ALL PASS (400 drops, 32-bit ordering, restart flush)"
+      ]
+    },
+    {
+      "suite": "packer",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [],
+      "evidence": "build/sim/packer/20261203T172310_733446Z_e3003f/result.json",
+      "result": [
+        "RESULT: ALL PASS - packer contract, 335378 cycles checked, 79056 full-frame entries"
+      ]
+    },
+    {
+      "suite": "parallel",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [],
+      "evidence": "build/sim/parallel/20261203T172328_108322Z_4ee680/result.json",
+      "result": [
+        "TB: finished (parallel build), 0 failure(s)  ->  RESULT: ALL PASS"
+      ]
+    },
+    {
+      "suite": "lvds",
+      "passed": true,
+      "all_hdl_and_testbench_hashes_match": true,
+      "verified_non_simulation_differences": [],
+      "evidence": "build/sim/lvds/20261203T172927_425129Z_6c0ac5/result.json",
+      "result": [
+        "RESULT: ALL PASS (0 failures)"
+      ]
+    }
+  ],
+  "host_verification": {
+    "passed": true,
+    "tests": 24,
+    "all_source_hashes_match": true,
+    "evidence": "build/verification/20261203T182405_536101Z_2d3798/result.json"
+  },
+  "tap_model_diagnostic_test": {
+    "passed": true,
+    "part": "xc7s50csga324-1",
+    "evidence": "build/lvds_audit_20261203/check_sweep_console.log",
+    "hardware_evidence": false
+  }
+}

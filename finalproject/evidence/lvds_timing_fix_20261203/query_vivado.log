@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Dec  3 11:19:43 2026
+# Process ID: 40704
+# Current directory: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203
+# Command line: vivado.exe -mode batch -source query_vivado.tcl -log query_vivado.log -journal query_vivado.jou
+# Log file: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203/query_vivado.log
+# Journal file: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203\query_vivado.jou
+# Running On: BharsYoga, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 12, Host memory: 16907 MB
+#-----------------------------------------------------------
+CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado.
+source query_vivado.tcl
+# puts "AVAILABLE_7SERIES: [get_parts -quiet xc7*]"
+AVAILABLE_7SERIES: xc7s6ftgb196-1 xc7s6ftgb196-1IL xc7s6ftgb196-1Q xc7s6ftgb196-2 xc7s6csga225-1 xc7s6csga225-1IL xc7s6csga225-1Q xc7s6csga225-2 xc7s6cpga196-1 xc7s6cpga196-1IL xc7s6cpga196-1Q xc7s6cpga196-2 xc7s15cpga196-1 xc7s15cpga196-1IL xc7s15cpga196-1Q xc7s15cpga196-2 xc7s15csga225-1 xc7s15csga225-1IL xc7s15csga225-1Q xc7s15csga225-2 xc7s15ftgb196-1 xc7s15ftgb196-1IL xc7s15ftgb196-1Q xc7s15ftgb196-2 xc7s25ftgb196-1 xc7s25ftgb196-1IL xc7s25ftgb196-1Q xc7s25ftgb196-2 xc7s25csga324-1 xc7s25csga324-1IL xc7s25csga324-1Q xc7s25csga324-2 xc7s25csga225-1 xc7s25csga225-1IL xc7s25csga225-1Q xc7s25csga225-2 xc7s50csga324-1 xc7s50csga324-1IL xc7s50csga324-1Q xc7s50csga324-2 xc7s50fgga484-1 xc7s50fgga484-1IL xc7s50fgga484-1Q xc7s50fgga484-2 xc7s50ftgb196-1 xc7s50ftgb196-1IL xc7s50ftgb196-1Q xc7s50ftgb196-2 xc7s100fgga676-1 xc7s100fgga676-1IL xc7s100fgga676-1Q xc7s100fgga676-2 xc7s100fgga484-1 xc7s100fgga484-1IL xc7s100fgga484-1Q xc7s100fgga484-2 xc7s75fgga484-1 xc7s75fgga484-1IL xc7s75fgga484-1Q xc7s75fgga484-2 xc7s75fgga676-1 xc7s75fgga676-1IL xc7s75fgga676-1Q xc7s75fgga676-2
+# help report_timing
+# help report_timing_summary
+# help report_clocks
+# help report_clock_interaction
+# help report_exceptions
+# exit
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 11:19:51 2026...

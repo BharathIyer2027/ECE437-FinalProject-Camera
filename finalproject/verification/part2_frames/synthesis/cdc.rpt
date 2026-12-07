@@ -1,0 +1,58 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Sat Dec  5 14:45:59 2026
+| Host         : BharsYoga running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/verification/part2_frames/synthesis/cdc.rpt
+| Design       : CMV300_FrameTimeline
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID      Severity  Count  Description
+------  --------  -----  --------------------------------------------------
+CDC-3   Info          8  1-bit synchronized with ASYNC_REG property
+CDC-6   Warning       1  Multi-bit synchronized with ASYNC_REG property
+CDC-10  Critical      2  Combinational logic detected before a synchronizer
+
+Source Clock: pixel
+Destination Clock: host
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                         Depth  Exception            Source (From)                                                                                             Destination (To)
+---  ------  --------  --------------------------------------------------  -----  -------------------  --------------------------------------------------------------------------------------------------------  -----------------------------------------------------------------------------------------------------------------------
+  1  CDC-10  Critical  Combinational logic detected before a synchronizer      2  Asynch Clock Groups  u_boundary/seen_reg/C                                                                                     faults_s0_reg[0]/D
+  2  CDC-10  Critical  Combinational logic detected before a synchronizer      2  Asynch Clock Groups  u_boundary/seen_reg/C                                                                                     faults_s0_reg[1]/D
+  3  CDC-3   Info      1-bit synchronized with ASYNC_REG property              2  Asynch Clock Groups  u_boundary/fault_reg/C                                                                                    faults_s0_reg[3]/D
+  4  CDC-3   Info      1-bit synchronized with ASYNC_REG property              2  Asynch Clock Groups  source_fault_reg/C                                                                                        faults_s0_reg[5]/D
+  5  CDC-3   Info      1-bit synchronized with ASYNC_REG property              2  Asynch Clock Groups  u_boundary/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.fifo_wr_rst_ic_reg/C  u_boundary/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst/syncstages_ff_reg[0]/D
+
+Source Clock: ui
+Destination Clock: host
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception            Source (From)                                                                                            Destination (To)
+---  -----  --------  ------------------------------------------  -----  -------------------  -------------------------------------------------------------------------------------------------------  ----------------------------------------------------------------------------------------------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_mapping/fault_reg/C                                                                                    faults_s0_reg[2]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  ui_fault_reg/C                                                                                           faults_s0_reg[4]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_mapping/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.fifo_wr_rst_ic_reg/C  u_mapping/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst/syncstages_ff_reg[0]/D
+
+Source Clock: host
+Destination Clock: pixel
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception            Source (From)                                                                                             Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -------------------  --------------------------------------------------------------------------------------------------------  -----------------------------------------------------------------------------------------------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  time_gray_reg[63:0]/C                                                                                     time_gray_s0_reg[63:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          2  Asynch Clock Groups  u_boundary/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.fifo_rd_rst_ic_reg/C  u_boundary/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst/syncstages_ff_reg[0]/D
+
+Source Clock: host
+Destination Clock: ui
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception            Source (From)                                                                                            Destination (To)
+---  -----  --------  ------------------------------------------  -----  -------------------  -------------------------------------------------------------------------------------------------------  ----------------------------------------------------------------------------------------------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  u_mapping/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.fifo_rd_rst_ic_reg/C  u_mapping/u_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst/syncstages_ff_reg[0]/D
+

@@ -1,0 +1,18 @@
+{
+  "suite": "sensors",
+  "passed": true,
+  "hardware_evidence": false,
+  "simulation_work_dir": "C:\\Users\\mail4\\AppData\\Local\\Temp\\ece437_sensors_dgtzgo91",
+  "sources_sha256": {
+    "build.py": "23bac74aeb6a490d93017a87f4e43e04044c46caf8f9afb6fad7d80cab308836",
+    "hdl\\I2C_Master.v": "6408b450b20e19e789c65e0d213dbee7274a9be028bee9b65a9d018f87f01ffc",
+    "hdl\\Sensor_Hub.v": "15d55e0fcefa773ce2e15a880bc1ce5bf3ccc64fa7a4389ce511747b8242509a",
+    "hdl\\Sensor_Sequencer.v": "d0ec2066c2f96f070317c8b61648ab34267f8779d6b301dfff655c5790a19ccb",
+    "hdl\\Sensor_TelemetryFifo.v": "bf77cdbe7782c8e30db6fafc09ca07add8714ac47e6688ee8f7fccdea37dfe34",
+    "sim\\sensor_i2c_target.sv": "00801b8297b5cf4c1fb814517e7b2bccc8da17fa3b12874ecaf7af48dfb21b89",
+    "sim\\tb_sensor_hub.sv": "51cbf458332e30ea0212649b81a2b23c21a7f7d4a614730a01aced0eb97f227a"
+  },
+  "result": [
+    "RESULT: ALL PASS; 2629 sensor/ownership/record checks, 0 failures"
+  ]
+}

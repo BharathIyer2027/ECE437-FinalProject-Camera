@@ -1,0 +1,141 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -a -R -O3 -debug typical -top tb_i2c_transmit -snapshot tb_i2c_transmit 
+Multi-threading is on. Using 14 slave threads.
+WARNING: [XSIM 43-4443] Standalone mode does not support debug levels
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.i2c_slave_model(NAME="ADT7420")
+Compiling module work.i2c_slave_model(NAME="LSM303_A")
+Compiling module work.I2C_Master_default
+Compiling module work.I2C_Transmit
+Compiling module work.tb_i2c_transmit
+Built simulation snapshot tb_i2c_transmit
+94000  TB: PASS idle after reset: busy=0 done=0 State=0, lines released
+---- 1: read ADT7420 ID register 0x0B (1 byte) ----
+7614000  ADT7420: START
+7614000  LSM303_A: START
+92767000  ADT7420: address 0x48 matched, WRITE
+92767000  LSM303_A: address 0x48 ignored (mine is 0x19)
+182940000  ADT7420: register pointer <= 0x0b
+182940000  LSM303_A: address 0x05 ignored (mine is 0x19)
+202978000  ADT7420: START
+202978000  LSM303_A: START
+288131000  ADT7420: address 0x48 matched,  READ
+288131000  LSM303_A: address 0x48 ignored (mine is 0x19)
+298151000  ADT7420: sending mem[0x0b] = 0xcb
+378304000  LSM303_A: address 0x65 ignored (mine is 0x19)
+388323000  ADT7420: master NACK, releasing bus
+398343000  ADT7420: STOP
+398343000  LSM303_A: STOP
+403382000  TB: done. READ  SAD 0x90 reg 0x0b -> ACK_frames=0000 rx_data=0xcb000000 error_bit=0  (40650 cycles = 402 us)
+403382000  TB: PASS 1: ID = 0xCB in rx_data[31:24]
+403382000  TB: PASS 1: all three frames ACKed
+403382000  TB: PASS 1: STOP seen, lines released, State 0
+403382000  TB: PASS 1: transaction time 350..420 us
+---- 2: read ADT7420 temperature 0x00/0x01 (2 bytes) ----
+410901000  ADT7420: START
+410901000  LSM303_A: START
+496055000  ADT7420: address 0x48 matched, WRITE
+496055000  LSM303_A: address 0x48 ignored (mine is 0x19)
+586227000  ADT7420: register pointer <= 0x00
+586227000  LSM303_A: address 0x00 ignored (mine is 0x19)
+606266000  ADT7420: START
+606266000  LSM303_A: START
+691419000  ADT7420: address 0x48 matched,  READ
+691419000  LSM303_A: address 0x48 ignored (mine is 0x19)
+701438000  ADT7420: sending mem[0x00] = 0x0c
+781592000  LSM303_A: address 0x06 ignored (mine is 0x19)
+791611000  ADT7420: master ACK, sending mem[0x01] = 0xa0
+871765000  LSM303_A: address 0x50 ignored (mine is 0x19)
+881784000  ADT7420: master NACK, releasing bus
+891803000  ADT7420: STOP
+891803000  LSM303_A: STOP
+896842000  TB: done. READ  SAD 0x90 reg 0x00 -> ACK_frames=0000 rx_data=0x0ca00000 error_bit=0  (49740 cycles = 492 us)
+896842000  TB: PASS 2: rx_data[31:16] = 0x0CA0
+896842000  TB: PASS 2: no error
+---- 3: write ADT7420 configuration 0x03 <= 0x80 ----
+904362000  ADT7420: START
+904362000  LSM303_A: START
+989515000  ADT7420: address 0x48 matched, WRITE
+989515000  LSM303_A: address 0x48 ignored (mine is 0x19)
+1079688000  ADT7420: register pointer <= 0x03
+1079688000  LSM303_A: address 0x01 ignored (mine is 0x19)
+1169861000  ADT7420: write mem[0x03] <= 0x80
+1169861000  LSM303_A: address 0x40 ignored (mine is 0x19)
+1189899000  ADT7420: STOP
+1189899000  LSM303_A: STOP
+1194938000  TB: done. WRITE SAD 0x90 reg 0x03 -> ACK_frames=0000 rx_data=0x00000000 error_bit=0  (30046 cycles = 297 us)
+1194938000  TB: PASS 3: slave memory updated
+1194938000  TB: PASS 3: three frames ACKed, STOP seen
+---- 4: read back configuration 0x03 ----
+1202458000  ADT7420: START
+1202458000  LSM303_A: START
+1287611000  ADT7420: address 0x48 matched, WRITE
+1287611000  LSM303_A: address 0x48 ignored (mine is 0x19)
+1377784000  ADT7420: register pointer <= 0x03
+1377784000  LSM303_A: address 0x01 ignored (mine is 0x19)
+1397822000  ADT7420: START
+1397822000  LSM303_A: START
+1482976000  ADT7420: address 0x48 matched,  READ
+1482976000  LSM303_A: address 0x48 ignored (mine is 0x19)
+1492995000  ADT7420: sending mem[0x03] = 0x80
+1573148000  LSM303_A: address 0x40 ignored (mine is 0x19)
+1583168000  ADT7420: master NACK, releasing bus
+1593187000  ADT7420: STOP
+1593187000  LSM303_A: STOP
+1598226000  TB: done. READ  SAD 0x90 reg 0x03 -> ACK_frames=0000 rx_data=0x80000000 error_bit=0  (40650 cycles = 402 us)
+1598226000  TB: PASS 4: read-back = 0x80
+---- 5: read from address 0x49 (nobody there) ----
+1605745000  ADT7420: START
+1605745000  LSM303_A: START
+1690899000  ADT7420: address 0x49 ignored (mine is 0x48)
+1690899000  LSM303_A: address 0x49 ignored (mine is 0x19)
+1710937000  ADT7420: STOP
+1710937000  LSM303_A: STOP
+1715976000  TB: done. READ  SAD 0x92 reg 0x0b -> ACK_frames=0001 rx_data=0x00000000 error_bit=0  (11866 cycles = 117 us)
+1715976000  TB: PASS 5: frame 1 NACKed (ACK_frames[0] = 1)
+1715976000  TB: PASS 5: aborted to STOP after frame 1 (~100 us), rx_data = 0
+1715976000  TB: PASS 5: lines released, State 0
+---- 6: read with byte count 0 (must behave as 1) ----
+1723496000  ADT7420: START
+1723496000  LSM303_A: START
+1808649000  ADT7420: address 0x48 matched, WRITE
+1808649000  LSM303_A: address 0x48 ignored (mine is 0x19)
+1898822000  ADT7420: register pointer <= 0x0b
+1898822000  LSM303_A: address 0x05 ignored (mine is 0x19)
+1918860000  ADT7420: START
+1918860000  LSM303_A: START
+2004014000  ADT7420: address 0x48 matched,  READ
+2004014000  LSM303_A: address 0x48 ignored (mine is 0x19)
+2014033000  ADT7420: sending mem[0x0b] = 0xcb
+2094186000  LSM303_A: address 0x65 ignored (mine is 0x19)
+2104206000  ADT7420: master NACK, releasing bus
+2114225000  ADT7420: STOP
+2114225000  LSM303_A: STOP
+2119264000  TB: done. READ  SAD 0x90 reg 0x0b -> ACK_frames=0000 rx_data=0xcb000000 error_bit=0  (40650 cycles = 402 us)
+2119264000  TB: PASS 6: byte count 0 -> one byte, ID = 0xCB
+---- 7: read LSM303 accel CTRL_REG1_A (0x20) on the same bus ----
+2126784000  ADT7420: START
+2126784000  LSM303_A: START
+2211937000  ADT7420: address 0x19 ignored (mine is 0x48)
+2211937000  LSM303_A: address 0x19 matched, WRITE
+2302110000  ADT7420: address 0x10 ignored (mine is 0x48)
+2302110000  LSM303_A: register pointer <= 0x20
+2322148000  ADT7420: START
+2322148000  LSM303_A: START
+2407301000  ADT7420: address 0x19 ignored (mine is 0x48)
+2407301000  LSM303_A: address 0x19 matched,  READ
+2417320000  LSM303_A: sending mem[0x20] = 0x07
+2497474000  ADT7420: address 0x03 ignored (mine is 0x48)
+2507493000  LSM303_A: master NACK, releasing bus
+2517512000  ADT7420: STOP
+2517512000  LSM303_A: STOP
+2522552000  TB: done. READ  SAD 0x32 reg 0x20 -> ACK_frames=0000 rx_data=0x07000000 error_bit=0  (40650 cycles = 402 us)
+2522552000  TB: PASS 7: LSM303 answered 0x07
+2522651000  TB: finished, 0 failure(s)  ->  RESULT: ALL PASS
+$finish called at time : 2522651040 ps : File "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_i2c_transmit.v" Line 147

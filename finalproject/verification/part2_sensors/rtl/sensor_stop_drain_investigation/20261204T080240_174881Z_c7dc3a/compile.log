@@ -1,0 +1,29 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v" into library work
+INFO: [VRFC 10-311] analyzing module I2C_Master
+WARNING: [VRFC 10-8426] non-net output port 'ACK_frames' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:19]
+WARNING: [VRFC 10-8426] non-net output port 'rx_data' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:20]
+WARNING: [VRFC 10-8426] non-net output port 'busy' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:21]
+WARNING: [VRFC 10-8426] non-net output port 'State' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:22]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v" into library work
+INFO: [VRFC 10-311] analyzing module Sensor_Sequencer
+WARNING: [VRFC 10-8426] non-net output port 'start' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:17]
+WARNING: [VRFC 10-8426] non-net output port 'address' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:18]
+WARNING: [VRFC 10-8426] non-net output port 'register_address' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:19]
+WARNING: [VRFC 10-8426] non-net output port 'record_valid' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:23]
+WARNING: [VRFC 10-8426] non-net output port 'record_data' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:25]
+WARNING: [VRFC 10-8426] non-net output port 'missed' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:26]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v" into library work
+INFO: [VRFC 10-311] analyzing module Sensor_TelemetryFifo
+WARNING: [VRFC 10-8426] non-net output port 'data' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v:10]
+WARNING: [VRFC 10-8426] non-net output port 'words' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v:11]
+WARNING: [VRFC 10-8426] non-net output port 'committed' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v:12]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v" into library work
+INFO: [VRFC 10-311] analyzing module Sensor_Hub
+WARNING: [VRFC 10-8426] non-net output port 'manual_done' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v:16]
+WARNING: [VRFC 10-8426] non-net output port 'manual_acks' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v:17]
+WARNING: [VRFC 10-8426] non-net output port 'manual_result' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v:18]
+WARNING: [VRFC 10-8426] non-net output port 'ticks' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v:24]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/sensor_i2c_target.sv" into library work
+INFO: [VRFC 10-311] analyzing module sensor_i2c_target
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_sensor_hub.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_sensor_hub

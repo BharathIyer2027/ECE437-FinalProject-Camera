@@ -1,0 +1,502 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Dec  4 10:54:56 2026
+# Process ID: 28116
+# Current directory: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject
+# Command line: vivado.exe -mode batch -source vivado/synth_sensor_hub.tcl -log C:\Users\mail4\OneDrive\Desktop\School\ece437\FinalProject\build\part2\finalproject\build\sensor_synth_final_20261204/vivado.log -journal C:\Users\mail4\OneDrive\Desktop\School\ece437\FinalProject\build\part2\finalproject\build\sensor_synth_final_20261204/vivado.jou
+# Log file: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/build/sensor_synth_final_20261204/vivado.log
+# Journal file: C:\Users\mail4\OneDrive\Desktop\School\ece437\FinalProject\build\part2\finalproject\build\sensor_synth_final_20261204/vivado.jou
+# Running On: BharsYoga, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 12, Host memory: 16907 MB
+#-----------------------------------------------------------
+source vivado/synth_sensor_hub.tcl
+# set root [file normalize "[file dirname [info script]]/.."]
+# if {![info exists ::env(SENSOR_SYNTH_DIR)]} {error "Set SENSOR_SYNTH_DIR to a fresh evidence directory"}
+# set out [file normalize $::env(SENSOR_SYNTH_DIR)]
+# file mkdir $out
+# create_project -in_memory -part xc7s50csga324-1
+create_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:31 . Memory (MB): peak = 374.953 ; gain = 44.605
+# foreach name {I2C_Master Sensor_Sequencer Sensor_TelemetryFifo Sensor_Hub} {
+#     read_verilog "$root/hdl/$name.v"
+# }
+# synth_design -top Sensor_Hub -part xc7s50csga324-1 -mode out_of_context
+Command: synth_design -top Sensor_Hub -part xc7s50csga324-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3412
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:23 ; elapsed = 00:00:30 . Memory (MB): peak = 811.363 ; gain = 411.531
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Sensor_Hub' [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v:4]
+INFO: [Synth 8-6157] synthesizing module 'Sensor_Sequencer' [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:4]
+	Parameter BASE_ID bound to: 0 - type: integer 
+	Parameter PERIOD0 bound to: 32'b00000001011100010010010000000000 
+	Parameter PERIOD1 bound to: 32'b00000000011110110000110000000000 
+	Parameter PERIOD2 bound to: 32'b00000000000101001000001000000000 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:117]
+INFO: [Synth 8-6155] done synthesizing module 'Sensor_Sequencer' (0#1) [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:4]
+INFO: [Synth 8-6157] synthesizing module 'I2C_Master' [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:8]
+	Parameter TICK_DIVIDE bound to: 66 - type: integer 
+	Parameter TIMEOUT_CYCLES bound to: 1008000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'I2C_Master' (0#1) [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:8]
+INFO: [Synth 8-6157] synthesizing module 'Sensor_Sequencer__parameterized0' [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:4]
+	Parameter BASE_ID bound to: 3 - type: integer 
+	Parameter PERIOD0 bound to: 32'b00000000000111101100001100000000 
+	Parameter PERIOD1 bound to: 32'b00000000000001101111110111000110 
+	Parameter PERIOD2 bound to: 32'b00000000000000111101100001100000 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:117]
+INFO: [Synth 8-6155] done synthesizing module 'Sensor_Sequencer__parameterized0' (0#1) [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v:4]
+INFO: [Synth 8-6157] synthesizing module 'Sensor_TelemetryFifo' [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v:4]
+	Parameter ADDR_BITS bound to: 12 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'Sensor_TelemetryFifo' (0#1) [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'Sensor_Hub' (0#1) [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v:4]
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[31] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[30] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[29] driven by constant 1
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[28] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[27] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[26] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[25] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[24] driven by constant 1
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[15] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[14] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[13] driven by constant 0
+WARNING: [Synth 8-7129] Port control[31] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[30] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[29] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[28] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[27] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[26] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[25] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[24] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[23] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[22] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[21] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[20] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[19] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[18] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[17] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[16] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[15] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[14] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[7] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[6] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[5] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[4] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[3] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[2] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[1] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[31] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[30] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[29] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[28] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[27] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[26] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[25] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[24] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[23] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[22] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[21] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[20] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[19] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[18] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[17] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[16] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[15] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[14] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[13] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[12] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[11] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[10] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[9] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[8] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[7] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[6] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[5] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[4] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[3] in module Sensor_Hub is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:32 ; elapsed = 00:00:41 . Memory (MB): peak = 929.520 ; gain = 529.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:36 ; elapsed = 00:00:47 . Memory (MB): peak = 929.520 ; gain = 529.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:36 ; elapsed = 00:00:47 . Memory (MB): peak = 929.520 ; gain = 529.688
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'Sensor_Sequencer'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'Sensor_Sequencer__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'manual_phase_reg' in module 'Sensor_Hub'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE5 |                              000 |                              000
+                  iSTATE |                              001 |                              001
+                 iSTATE0 |                              010 |                              010
+                 iSTATE1 |                              011 |                              011
+                 iSTATE4 |                              100 |                              100
+                 iSTATE2 |                              101 |                              101
+                 iSTATE3 |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'Sensor_Sequencer'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE5 |                              000 |                              000
+                  iSTATE |                              001 |                              001
+                 iSTATE0 |                              010 |                              010
+                 iSTATE1 |                              011 |                              011
+                 iSTATE4 |                              100 |                              100
+                 iSTATE2 |                              101 |                              101
+                 iSTATE3 |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'Sensor_Sequencer__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE0 |                              001 |                               00
+                 iSTATE1 |                              010 |                               01
+                  iSTATE |                              100 |                               10
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'manual_phase_reg' using encoding 'one-hot' in module 'Sensor_Hub'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:48 ; elapsed = 00:00:58 . Memory (MB): peak = 939.203 ; gain = 539.371
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 8     
+	   2 Input   32 Bit       Adders := 4     
+	   2 Input   13 Bit       Adders := 3     
+	   2 Input   12 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 3     
+	   2 Input    3 Bit       Adders := 3     
+	   2 Input    2 Bit       Adders := 3     
+	   3 Input    2 Bit       Adders := 2     
++---Registers : 
+	              256 Bit    Registers := 2     
+	               64 Bit    Registers := 4     
+	               32 Bit    Registers := 28    
+	               13 Bit    Registers := 1     
+	                8 Bit    Registers := 17    
+	                7 Bit    Registers := 5     
+	                4 Bit    Registers := 8     
+	                3 Bit    Registers := 6     
+	                2 Bit    Registers := 9     
+	                1 Bit    Registers := 24    
++---RAMs : 
+	             128K Bit	(4096 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   7 Input  256 Bit        Muxes := 2     
+	   2 Input  256 Bit        Muxes := 2     
+	  10 Input   64 Bit        Muxes := 2     
+	   2 Input   64 Bit        Muxes := 7     
+	   2 Input   32 Bit        Muxes := 14    
+	   3 Input   32 Bit        Muxes := 8     
+	   4 Input   13 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 32    
+	   5 Input    8 Bit        Muxes := 1     
+	   7 Input    8 Bit        Muxes := 6     
+	   3 Input    8 Bit        Muxes := 9     
+	   2 Input    7 Bit        Muxes := 6     
+	   4 Input    7 Bit        Muxes := 1     
+	   5 Input    7 Bit        Muxes := 2     
+	   3 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 2     
+	   3 Input    6 Bit        Muxes := 6     
+	   6 Input    6 Bit        Muxes := 2     
+	   7 Input    4 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 8     
+	 198 Input    4 Bit        Muxes := 2     
+	   3 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 13    
+	   4 Input    3 Bit        Muxes := 3     
+	   7 Input    3 Bit        Muxes := 6     
+	 198 Input    3 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 25    
+	   6 Input    1 Bit        Muxes := 6     
+	   2 Input    1 Bit        Muxes := 80    
+	   7 Input    1 Bit        Muxes := 18    
+	 198 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[31] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[30] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[29] driven by constant 1
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[28] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[27] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[26] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[25] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[24] driven by constant 1
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[15] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[14] driven by constant 0
+WARNING: [Synth 8-3917] design Sensor_Hub has port status[13] driven by constant 0
+WARNING: [Synth 8-7129] Port control[31] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[30] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[29] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[28] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[27] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[26] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[25] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[24] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[23] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[22] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[21] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[20] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[19] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[18] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[17] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[16] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[15] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port control[14] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[31] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[30] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[29] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[28] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[27] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[26] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[25] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[24] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[23] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[22] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[21] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[20] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[19] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[18] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[17] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[16] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[15] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[14] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[13] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[12] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[11] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[10] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[9] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[8] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[7] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[6] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[5] in module Sensor_Hub is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_select[4] in module Sensor_Hub is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_manual_phase_reg[2]) is unused and will be removed from module Sensor_Hub.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:58 ; elapsed = 00:02:25 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|I2C_Master  | SCL        | 256x1         | LUT            | 
+|I2C_Master  | SCL        | 256x1         | LUT            | 
+|I2C_Master  | SCL        | 256x1         | LUT            | 
++------------+------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+---------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+---------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Sensor_Hub  | u_telemetry/mem_reg | 4 K x 32(READ_FIRST)   | W |   | 4 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 4      | 
++------------+---------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:01 ; elapsed = 00:02:29 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+---------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+---------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Sensor_Hub  | u_telemetry/mem_reg | 4 K x 32(READ_FIRST)   | W |   | 4 K x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 4      | 
++------------+---------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_telemetry/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_telemetry/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_telemetry/mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_telemetry/mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:06 ; elapsed = 00:02:34 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:28 ; elapsed = 00:03:00 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:28 ; elapsed = 00:03:00 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:28 ; elapsed = 00:03:01 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:29 ; elapsed = 00:03:01 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:29 ; elapsed = 00:03:02 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:30 ; elapsed = 00:03:02 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |   404|
+|2     |LUT1     |    55|
+|3     |LUT2     |   754|
+|4     |LUT3     |   600|
+|5     |LUT4     |   323|
+|6     |LUT5     |   360|
+|7     |LUT6     |  1024|
+|8     |MUXF7    |     4|
+|9     |RAMB36E1 |     4|
+|10    |FDRE     |  2663|
+|11    |FDSE     |    51|
++------+---------+------+
+
+Report Instance Areas: 
++------+----------------------+---------------------------------+------+
+|      |Instance              |Module                           |Cells |
++------+----------------------+---------------------------------+------+
+|1     |top                   |                                 |  6242|
+|2     |  \g_bus[0].u_master  |I2C_Master                       |   923|
+|3     |  \g_bus[0].u_seq     |Sensor_Sequencer                 |  1787|
+|4     |  \g_bus[1].u_master  |I2C_Master_0                     |   944|
+|5     |  \g_bus[1].u_seq     |Sensor_Sequencer__parameterized0 |  1767|
+|6     |  u_telemetry         |Sensor_TelemetryFifo             |   663|
++------+----------------------+---------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:30 ; elapsed = 00:03:03 . Memory (MB): peak = 1212.355 ; gain = 812.523
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 125 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:30 ; elapsed = 00:03:03 . Memory (MB): peak = 1212.355 ; gain = 812.523
+Synthesis Optimization Complete : Time (s): cpu = 00:02:30 ; elapsed = 00:03:03 . Memory (MB): peak = 1212.355 ; gain = 812.523
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.267 . Memory (MB): peak = 1212.355 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 412 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1221.844 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: fb544952
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 124 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:40 ; elapsed = 00:03:22 . Memory (MB): peak = 1221.844 ; gain = 846.891
+# create_clock -name sensor_clk -period 9.920635 [get_ports clk]
+WARNING: [Vivado 12-2489] -period contains time 9.920635 which will be rounded to 9.921 to ensure it is an integer multiple of 1 picosecond
+# report_utilization -hierarchical -file "$out/utilization.rpt"
+# report_timing_summary -file "$out/synthesis_timing.rpt"
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "clk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:34 ; elapsed = 00:00:39 . Memory (MB): peak = 1454.520 ; gain = 232.676
+# write_checkpoint -force "$out/sensor_hub_synth.dcp"
+INFO: [Timing 38-480] Writing timing data to binary archive.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/build/sensor_synth_final_20261204/sensor_hub_synth.dcp' has been generated.
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {REF_NAME =~ LD*}'.
+# set latches [get_cells -hier -filter {REF_NAME =~ LD*}]
+# if {[llength $latches]} {error "Unexpected inferred latches: $latches"}
+# set brams [get_cells -hier -filter {REF_NAME =~ RAMB*}]
+# if {![llength $brams]} {error "Telemetry storage did not infer block RAM"}
+# puts "SENSOR SYNTH PASS: [llength $brams] block RAM primitives, zero latches; not target timing signoff"
+SENSOR SYNTH PASS: 4 block RAM primitives, zero latches; not target timing signoff
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 10:59:55 2026...

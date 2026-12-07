@@ -1,0 +1,15 @@
+build/
+tmp/
+results/
+submission/
+bitfile/
+__pycache__/
+*.pyc
+.Xil/
+xsim.dir/
+*.log
+*.jou
+*.pb
+*.wdb
+*.str
+.venv/

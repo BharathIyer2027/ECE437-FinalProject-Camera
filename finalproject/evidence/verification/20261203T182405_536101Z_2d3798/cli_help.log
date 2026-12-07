@@ -1,0 +1,10 @@
+usage: part1.py [-h]
+                {eye,capture,bench,sweep,dark,analyze,compare,synthetic} ...
+
+Part 1 acquisition and analysis. Run --help; see learning notes section 24.
+
+positional arguments:
+  {eye,capture,bench,sweep,dark,analyze,compare,synthetic}
+
+options:
+  -h, --help            show this help message and exit

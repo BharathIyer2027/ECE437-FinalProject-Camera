@@ -1,0 +1,1281 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Dec  3 11:21:03 2026
+# Process ID: 28844
+# Current directory: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203
+# Command line: vivado.exe -mode batch -source compare_synthesis.tcl -log compare_synthesis.log -journal compare_synthesis.jou
+# Log file: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203/compare_synthesis.log
+# Journal file: C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203\compare_synthesis.jou
+# Running On: BharsYoga, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 12, Host memory: 16907 MB
+#-----------------------------------------------------------
+source compare_synthesis.tcl
+# set evidence [file dirname [file normalize [info script]]]
+# set root [file normalize "$evidence/../.."]
+# puts [help report_timing]
+report_timing
+
+Description: 
+Report timing paths
+
+Syntax: 
+report_timing  [-from <args>] [-rise_from <args>] [-fall_from <args>]
+               [-to <args>] [-rise_to <args>] [-fall_to <args>]
+               [-through <args>] [-rise_through <args>] [-fall_through <args>]
+               [-delay_type <arg>] [-setup] [-hold] [-max_paths <arg>]
+               [-nworst <arg>] [-unique_pins] [-path_type <arg>] [-input_pins]
+               [-no_header] [-no_reused_label] [-slack_lesser_than <arg>]
+               [-slack_greater_than <arg>] [-group <args>] [-sort_by <arg>]
+               [-no_report_unconstrained] [-user_ignored] [-of_objects <args>]
+               [-significant_digits <arg>] [-column_style <arg>] [-file <arg>]
+               [-append] [-name <arg>] [-no_pr_attribute] [-no_pblock]
+               [-routable_nets] [-return_string] [-warn_on_violation]
+               [-cells <args>] [-rpx <arg>] [-quiet] [-verbose]
+
+Usage: 
+  Name                        Description
+  ---------------------------------------
+  [-from]                     From pins, ports, cells or clocks
+  [-rise_from]                Rising from pins, ports, cells or clocks
+  [-fall_from]                Falling from pins, ports, cells  or clocks
+  [-to]                       To pins, ports, cells or clocks
+  [-rise_to]                  Rising to pins, ports, cells or clocks
+  [-fall_to]                  Falling to pins, ports, cells or clocks
+  [-through]                  Through pins, ports, cells or nets
+  [-rise_through]             Rising through pins, ports, cells or nets
+  [-fall_through]             Falling through pins, ports, cells or nets
+  [-delay_type]               Type of path delay: Values: max, min, min_max, 
+                              max_rise, max_fall, min_rise, min_fall
+                              Default: max
+  [-setup]                    Report max delay timing paths (equivalent to 
+                              -delay_type max)
+  [-hold]                     Report min delay timing paths (equivalent to 
+                              -delay_type min)
+  [-max_paths]                Maximum number of paths to output when sorted 
+                              by slack, or per path group when sorted by 
+                              group: Value >=1
+                              Default: 1
+  [-nworst]                   List up to N worst paths to endpoint: Value >=1
+                              Default: 1
+  [-unique_pins]              for each unique set of pins, show at most 1 
+                              path per path group
+  [-path_type]                Format for path report: Values: end, summary, 
+                              short, full, full_clock, full_clock_expanded
+                              Default: full_clock_expanded
+  [-input_pins]               Show input pins in path
+  [-no_header]                Do not generate a report header
+  [-no_reused_label]          Do not label reuse status on pins in the report
+  [-slack_lesser_than]        Display paths with slack less than this
+                              Default: 1e+30
+  [-slack_greater_than]       Display paths with slack greater than this
+                              Default: -1e+30
+  [-group]                    Limit report to paths in this group(s)
+  [-sort_by]                  Sorting order of paths: Values: group, slack
+                              Default: slack
+  [-no_report_unconstrained]  Do not report infinite slack paths
+  [-user_ignored]             Only report paths which have infinite slack 
+                              because of set_false_path or set_clock_groups 
+                              timing constraints
+  [-of_objects]               Report timing for these paths
+  [-significant_digits]       Number of digits to display: Range: 0 to 3
+                              Default: 3
+  [-column_style]             style for path report columns: Values: 
+                              variable_width, anchor_left, fixed_width
+                              Default: anchor_left
+  [-file]                     Filename to output results to. (send output to 
+                              console if -file is not used)
+  [-append]                   Append the results to file, don't overwrite the
+                              results file
+  [-name]                     Output the results to GUI panel with this name
+  [-no_pr_attribute]          for Dynamic Function eXchange designs, do not 
+                              report whether netlist resources are in the 
+                              static or reconfigurable regions
+  [-no_pblock]                report timing without pblock column
+  [-routable_nets]            store the number of routable nets traversed as 
+                              a property on timing paths.
+  [-return_string]            return report as string
+  [-warn_on_violation]        issue a critical warning when the report 
+                              contains a timing violation
+  [-cells]                    run report_timing on the specified cell(s)
+  [-rpx]                      Filename to output interactive results to.
+  [-quiet]                    Ignore command errors
+  [-verbose]                  Suspend message limits during command execution
+
+Categories: 
+Report, Timing
+
+Description:
+
+  Important: If the design has no timing constraints, report_timing reports
+  on unconstrained paths in the design. However, if even one path has timing
+  constraints then report_timing only reports on the constrained paths in the
+  design, unless unconstrained timing paths are specified by the -from/-to
+  options.
+
+  This command performs timing analysis on the specified timing paths of the
+  current Synthesized or Implemented Design. By default the tool reports the
+  timing path with the worst calculated slack within each path group.
+  However, you can optionally increase the number of paths and delays
+  reported with the use of the -nworst or -max_paths arguments.
+
+  Tip: The report_timing can be multi-threaded to speed the process. Refer to
+  the set_param command for more information on setting the
+  general.maxThreads parameter.
+
+  The timing engine runs in "quad" timing mode, analyzing min and max delays
+  for both slow and fast corners. You can configure the type of analysis
+  performed by the config_timing_corners command. However, it is not
+  recommended to change the default because this reduces the timing analysis
+  coverage.
+
+  Note: By default the report is written to the Tcl console or STD output.
+  However, the results can also be written to the GUI, to a file, or returned
+  as a string if desired.
+
+Arguments:
+
+  -from <args> - (Optional) The starting points of the timing paths to be
+  analyzed. Ports, pins, or cells can be specified as timing path
+  startpoints. You can also specify a clock object, and all startpoints
+  clocked by the named clock will be analyzed.
+
+  -rise_from <args> - (Optional) Similar to the -from option, but only the
+  rising edge of signals coming from the startpoints are considered for
+  timing analysis. If a clock object is specified, only the paths launched by
+  the rising edge of the clock are considered as startpoints.
+
+  -fall_from <args> - (Optional) Similar to the -from option, but only the
+  falling edge of signals coming from the startpoints are considered for
+  timing analysis. If a clock object is specified, only the paths launched by
+  the falling edge of the clock are considered as startpoints.
+
+  -to <args> - (Optional) The endpoints, or destination objects of timing
+  paths to be analyzed. Ports, pins, and cell objects can be specified as
+  endpoints. A clock object can also be specified, in which case endpoints
+  clocked by the named clock are analyzed.
+
+  -rise_to <args> - (Optional) Similar to the -to option, but only the rising
+  edge of signals going to the endpoints is considered for timing analysis.
+  If a clock object is specified, only the paths captured by the rising edge
+  of the named clock are considered as endpoints.
+
+  -fall_to <args> - (Optional) Similar to the -to option, but only the
+  falling edge of signals going to the endpoints is considered for timing
+  analysis. If a clock object is specified, only the paths captured by the
+  falling edge of the named clock are considered as endpoints.
+
+  -through <args> - (Optional) Consider only paths through the specified
+  pins, cell instance, or nets during timing analysis. You can specify
+  individual -through (or -rise_through and -fall_through) points in sequence
+  to define a specific path through the design for analysis. The order of the
+  specified through points is important to define a specific path. You can
+  also specify through points with multiple objects, in which case the timing
+  path can pass through any of the specified through objects.
+
+  -rise_through <args> - (Optional) Similar to the -through option, but
+  timing analysis is only performed on paths with a rising transition at the
+  specified objects.
+
+  -fall_through <args> - (Optional) Similar to the -through option, but
+  timing analysis is only performed on paths with a falling transition at the
+  specified objects.
+
+  -delay_type <arg> - (Optional) Specifies the type of delay to analyze when
+  running the timing report. The valid values are min, max, min_max,
+  max_rise, max_fall, min_rise, min_fall. The default setting for -delay_type
+  is max.
+
+  -setup - (Optional) Check for setup violations. This is the same as
+  specifying -delay_type max.
+
+  -hold - (Optional) Check for hold violations. This is the same as
+  specifying -delay_type min.
+
+  Tip: -setup and -hold can be specified together, which is the same as
+  specifying -delay_type min_max.
+
+  -max_paths <arg> - (Optional) The maximum number of paths to output when
+  sorted by slack; or maximum number of paths per path group when sorted by
+  group, as specified by -sort_by. This is specified as a value greater than
+  or equal to 1. By default the report_timing command will report the single
+  worst timing path, or the worst path per path group.
+
+  -nworst <arg> - (Optional) The number of timing paths per endpoint to
+  output in the timing report. The timing report will return the <N> worst
+  paths based on the specified value, greater than or equal to 1. The default
+  setting is 1.
+
+  -unique_pins - (Optional) Show only one timing path for each unique set of
+  pins.
+
+  -path_type <arg> - (Optional) Specify the path data to output in the timing
+  report. The default format is full_clock_expanded. The valid path types
+  are:
+
+   *  end - Shows the endpoint of the path only, with calculated timing values.
+
+   *  summary - Displays the startpoints and endpoints with slack calculation.
+
+   *  short - Displays the startpoints and endpoints with calculated timing
+      values.
+
+   *  full - Displays the full timing path, including startpoints, through
+      points, and endpoints.
+
+   *  full_clock - Displays full clock paths in addition to the full timing
+      path.
+
+   *  full_clock_expanded - Displays full clock paths between a master clock
+      and generated clocks in addition to the full_clock timing path. This is
+      the default setting.
+
+  -input_pins - (Optional) Show input pins in the timing path report. For use
+  with -path_type full, full_clock, and full_clock_expanded.
+
+  -no_header - (Optional) Do not write a header to the report.
+
+  -no_reused_label - (Optional) Disable the reporting of reuse information in
+  designs that use incremental place and route based on an existing design
+  checkpoint (DCP) file. Both placement and routing can be completed
+  incrementally, based on prior results stored in a Design Checkpoint file
+  (DCP), using the incremental implementation flow. Refer to the
+  read_checkpoint command, or to Vivado Design Suite User Guide:
+  Implementation (UG904) for more information on incremental place and route.
+  By default, designs using incremental place and route have pins labeled
+  with information related to the physical data reused from the specified
+  incremental checkpoint. This option removes the reuse labels including the
+  following:
+
+   *  Routing: Placement and routing to this pin are reused.
+
+   *  Placement: Cell placement is reused but routing to this pin is not
+      reused.
+
+   *  Moved: Neither cell placement nor routing to this pin is reused.
+
+   *  New: The cell, net, or pin is new. It does not exist in the incremental
+      checkpoint.
+
+  -slack_lesser_than <arg> - (Optional) Report timing on paths with a
+  calculated slack value less than the specified value. Used with
+  -slack_greater_than to provide a range of slack values of specific
+  interest.
+
+  -slack_greater_than <arg> - (Optional) Report timing on paths with a
+  calculated slack value greater than the specified value. Used with
+  -slack_lesser_than to provide a range of slack values of specific interest.
+
+  -group <args> - (Optional) Report timing for paths in the specified path
+  groups. Currently defined path groups can be determined with the
+  get_path_groups command.
+
+  Tip: Each clock creates a path group. Path groups can also be defined with
+  the group_path command. The -group option cannot be specified with
+  -of_objects, which also specifies timing path objects.
+
+  -sort_by [ slack | group ] - (Optional) Sort timing paths in the report by
+  slack values, or by path group. Valid values are slack or group. By
+  default, the report_timing command reports the worst, or -nworst, timing
+  paths in the design. However, with -sort_by group, the report_timing
+  command returns the worst, or -nworst, paths of each path group.
+
+  -no_report_unconstrained - (Optional) Do not report timing on unconstrained
+  paths. Without this option specified, the report_timing command will
+  include unconstrained paths which will have infinite slack.
+
+  -user_ignored - (Optional) Report only the paths that are usually ignored
+  by timing due to presence of set_false_path or set_clock_groups
+  constraints.
+
+  Note: The -user_ignored and -no_report_unconstrained options are mutually
+  exclusive and cannot be specified together. The -user_ignored option is
+  also mutually exclusive with the -slack_lesser_than and -slack_greater_than
+  options.
+
+  -of_objects <args> - (Optional) Report timing on the specified timing path
+  objects. Used with the get_timing_paths command.
+
+  Tip: The -of_objects option cannot be used with the various forms of -from,
+  -to, or -through options which are also used to identify timing paths to
+  report. The -of_objects option, which defines a timing path object
+  containing a DELAY_TYPE property, cannot be used with -setup, -hold or
+  -delay_type, which all also define a delay type. The -of_objects option
+  also cannot be specified with -group, which defines groups of timing path
+  objects.
+
+  -significant_digits <arg> - (Optional) The number of significant digits in
+  the output results. The valid range is 0 to 3. The default setting is 3
+  significant digits.
+
+  -column_style [ variable_width | anchor_left | fixed_width ] - (Optional)
+  Specify the format of the timing path portion of the timing report output.
+  The default format is anchor_left.
+
+  -file <arg> - (Optional) Write the report into the specified file. The
+  specified file will be overwritten if one already exists, unless -append is
+  also specified.
+
+  Note: If the path is not specified as part of the file name, the file will
+  be written into the current working directory, or the directory from which
+  the tool was launched.
+
+  -append - (Optional) Append the output of the command to the specified file
+  rather than overwriting it.
+
+  Note: The -append option can only be used with the -file option.
+
+  -name <arg> - (Optional) Specifies the name of the results set for the GUI.
+
+  -no_pr_attribute <arg> - (Optional) This option disables the standard
+  reporting of the Partial Reconfiguration (PR) attribute data. For PR
+  designs, the logical path is appended to identify cells as belonging to a
+  reconfigurable partition (:RP#), or to the static region of the design
+  (:S).
+
+  -no_pblock - (Optional) Do not report the Pblock information when there are
+  some Pblocks on the path.
+
+  -routable_nets - (Optional) Report the number of routable nets traversed as
+  a property of the timing paths returned.
+
+  -return_string - (Optional) Directs the output to a Tcl string rather than
+  to the standard output. The Tcl string can be captured by a variable
+  definition and parsed or otherwise processed.
+
+  Note: This argument cannot be used with the -file option.
+
+  -warn_on_violation - (Optional) Specify that a Critical Warning will be
+  generated by the Vivado Design Suite when the timing report contains a
+  timing violation.
+
+  -cells <arg> - (Option) Generate the timing report on the specified
+  hierarchical cells. The details of the report will be based on the
+  specified cells rather than the whole design.
+
+  -rpx <arg> - (Optional) Specify the file name and path of an Xilinx report
+  file (RPX) to write. This is different from writing the report results to a
+  file using the -file argument. The RPX file is an interactive report that
+  contains all the report information and can be reloaded into memory in the
+  Vivado Design Suite using the open_report command. You should add a .rpx
+  file extension to the specified file name, as the Vivado tool will not
+  automatically assign a file extension.
+
+  Note: If the path is not specified as part of the file name, the file will
+  be written into the current working directory, or the directory from which
+  the tool was launched.
+
+  -quiet - (Optional) Execute the command quietly, returning no messages from
+  the command. The command also returns TCL_OK regardless of any errors
+  encountered during execution.
+
+  Note: Any errors encountered on the command-line, while launching the
+  command, will be returned. Only errors occurring inside the command will be
+  trapped.
+
+  -verbose - (Optional) Temporarily override any message limits and return
+  all messages from this command.
+
+  Note: Message limits can be defined with the set_msg_config command.
+
+Examples:
+
+  The following example reports the timing for the 5 worst paths in the
+  design, reporting the full timing path, including input pins, with timing
+  values:
+
+    report_timing -nworst 5 -path_type full -input_pins
+
+  The following example shows the use of the multiple through points to
+  define both a specific path (through state_reg1) and alternate paths
+  (through count_3 or count_4), and writes the timing results to the
+  specified file:
+
+    report_timing -from go -through {state_reg1} \
+       -through { count_3  count_4 } \
+       -to done -path_type summary -file C:/Data/timing1.txt
+
+See Also:
+
+   *  get_path_groups
+   *  get_timing_paths
+   *  group_path
+   *  place_design
+   *  report_timing_summary
+   *  route_design
+   *  set_clock_groups
+   *  set_false_path
+   *  get_msg_config
+   *  set_msg_config
+
+# puts [help report_timing_summary]
+report_timing_summary
+
+Description: 
+Report timing summary
+
+Syntax: 
+report_timing_summary  [-check_timing_verbose] [-delay_type <arg>]
+                       [-no_detailed_paths] [-setup] [-hold] [-max_paths <arg>]
+                       [-nworst <arg>] [-unique_pins] [-path_type <arg>]
+                       [-no_reused_label] [-input_pins] [-no_pr_attribute]
+                       [-no_pblock] [-routable_nets] [-slack_lesser_than <arg>]
+                       [-report_unconstrained] [-significant_digits <arg>]
+                       [-no_header] [-file <arg>] [-append] [-name <arg>]
+                       [-return_string] [-warn_on_violation] [-datasheet]
+                       [-cells <args>] [-rpx <arg>] [-quiet] [-verbose]
+
+Usage: 
+  Name                     Description
+  ------------------------------------
+  [-check_timing_verbose]  produce a verbose report when checking the design 
+                           for potential timing problems
+  [-delay_type]            Type of path delay: Values: max, min, min_max
+                           Default: min_max
+  [-no_detailed_paths]     do not report timing paths for each clock and path
+                           group analyzed
+  [-setup]                 Report max delay timing paths (equivalent to 
+                           -delay_type max)
+  [-hold]                  Report min delay timing paths (equivalent to 
+                           -delay_type min)
+  [-max_paths]             Maximum number of paths to report per clock or 
+                           path group: Value >=1
+                           Default: 1
+  [-nworst]                List up to N worst paths to endpoint: Value >=1
+                           Default: 1
+  [-unique_pins]           for each unique set of pins, show at most 1 path 
+                           per path group
+  [-path_type]             Format for path report: Values: end summary short 
+                           full full_clock full_clock_expanded
+                           Default: full_clock_expanded
+  [-no_reused_label]       Do not label reuse status on pins in the report
+  [-input_pins]            Show input pins in path
+  [-no_pr_attribute]       for Dynamic Function eXchange designs, do not 
+                           report whether netlist resources are in the static
+                           or reconfigurable regions
+  [-no_pblock]             report timing summary without pblock column
+  [-routable_nets]         store the number of routable nets traversed as a 
+                           property on timing paths.
+  [-slack_lesser_than]     Display paths with slack less than this
+                           Default: 1e+30
+  [-report_unconstrained]  report unconstrained and user ignored paths
+  [-significant_digits]    Number of digits to display: Range: 0 to 3
+                           Default: 3
+  [-no_header]             do not generate a report header
+  [-file]                  Filename to output results to. (send output to 
+                           console if -file is not used)
+  [-append]                Append the results to file, don't overwrite the 
+                           results file
+  [-name]                  Output the results to GUI panel with this name
+  [-return_string]         return report as string
+  [-warn_on_violation]     issue a critical warning when the report contains 
+                           a timing violation
+  [-datasheet]             Include data sheet report
+  [-cells]                 run report_timing_summary on the specified cell(s)
+  [-rpx]                   Filename to output interactive results to.
+  [-quiet]                 Ignore command errors
+  [-verbose]               Suspend message limits during command execution
+
+Categories: 
+Report, Timing
+
+Description:
+
+  Tip: The report_timing_summary can be multi-threaded to speed the process.
+  Refer to the set_param command for more information on setting the
+  general.maxThreads parameter.
+
+  Generate a timing summary to help understand if the design has met timing
+  requirements. The timing summary can be run on an open Synthesized or
+  Implemented Design.
+
+  The timing summary report includes the following information:
+
+   *  Timer Settings - Details the timing engine settings used to generate
+      the timing information in the report.
+
+   *  Check Timing - Contains the same information that is produced by the
+      check_timing command, which summarizes potential timing issues.
+
+   *  Design Timing Summary - Provides a summary of the timing of the design,
+      including values for worst and total negative slack (WNS/TNS), worst
+      and total hold slack (WHS/THS), and component switching limits (CSL).
+
+   *  Clock Definitions - Contains the same information that is produced by
+      the report_clocks command, showing all the clocks that were created for
+      the design, either by create_clock, create_generated_clock, or
+      automatically by the tool.
+
+   *  Intra-Clock Table - Summarizes timing paths with the same source and
+      destination clocks.
+
+   *  Inter-Clock Table - Summarizes timing paths with different source and
+      destination clocks.
+
+   *  Path Group Table - Shows default path groups and user-defined path
+      groups created by the group_path command.
+
+   *  Timing Details - Contains detailed timing paths, both max delay and min
+      delay, as well as component switching limits for each clock defined,
+      similar to the report_timing command.
+
+   *  Data sheet - Contains the same information that is produced by the
+      report_datasheet command. It contains the timing characteristics of a
+      design at the I/O ports. The data sheet information is added to the
+      summary report only when the -datasheet option is specified.
+
+  This command is automatically run during implementation as part of the
+  launch_runs command.
+
+  Note: By default the report is written to the Tcl console or STD output.
+  However, the results can also be written to a file or returned as a string
+  if desired.
+
+Arguments:
+
+  -check_timing_verbose - (Optional) Output a verbose timing summary report.
+
+  -delay_type <arg> - (Optional) Specifies the type of delay to analyze when
+  running the timing report. The valid values are min, max, min_max. The
+  default setting for -delay_type is min_max.
+
+  -no_detailed_paths - (Optional) Do not report the full timing path for each
+  clock or path group analyzed.
+
+  -setup - (Optional) Check for setup violations. This is the same as
+  specifying -delay_type max.
+
+  -hold - (Optional) Check for hold violations. This is the same as
+  specifying -delay_type min.
+
+  Note: -setup and -hold can be specified together, which is the same as
+  specifying -delay_type min_max.
+
+  -max_paths <arg> - (Optional) The maximum number of paths to report per
+  clock or per path group. This is specified as a value greater than or equal
+  to 1. By default the report_timing_summary command will report the single
+  worst timing path, or the worst path per path group.
+
+  -nworst <arg> - (Optional) The number of timing paths to output in the
+  timing report. The timing report will return the <N> worst paths to
+  endpoints based on the specified value, greater than or equal to 1. The
+  default setting is 1.
+
+  -unique_pins - (Optional) Only report timing paths through each unique set
+  of pins, reporting one path per path group.
+
+  -path_type <arg> - (Optional) Specify the path data to output in the timing
+  summary report. The default format is full_clock_expanded. The valid path
+  types are:
+
+   *  end - Shows the endpoint of the path only, with calculated timing values.
+
+   *  summary - Displays the startpoints and endpoints with slack calculation.
+
+   *  short - Displays the startpoints and endpoints with calculated timing
+      values.
+
+   *  full - Displays the full timing path, including startpoints, through
+      points, and endpoints.
+
+   *  full_clock - Displays full clock paths in addition to the full timing
+      path.
+
+   *  full_clock_expanded - Displays full clock paths between a master clock
+      and generated clocks in addition to the full_clock timing path. This is
+      the default setting.
+
+  -no_reused_label - (Optional) Disable the reporting of reuse information in
+  designs that use incremental place and route based on an existing design
+  checkpoint (DCP) file. Both placement and routing can be completed
+  incrementally, based on prior results stored in a Design Checkpoint file
+  (DCP), using the incremental implementation flow. Refer to the
+  read_checkpoint command, or to Vivado Design Suite User Guide:
+  Implementation (UG904) for more information on incremental place and route.
+  By default, designs using incremental place and route have pins labeled
+  with information related to the physical data reused from the specified
+  incremental checkpoint. This option removes the reuse labels including the
+  following:
+
+   *  Routing: Placement and routing to this pin are reused.
+
+   *  Placement: Cell placement is reused but routing to this pin is not
+      reused.
+
+   *  Moved: Neither cell placement nor routing to this pin is reused.
+
+   *  New: The cell, net, or pin is new. It does not exist in the incremental
+      checkpoint.
+
+  -input_pins - (Optional) Show input pins in the timing path report. For use
+  with -path_type full, full_clock, and full_clock_expanded.
+
+  -no_pr_attribute <arg> - (Optional) For Partial Reconfiguration (PR)
+  designs, this option disables the standard reporting of data that indicates
+  whether netlist resources are in the static or reconfigurable regions.
+
+  -no_pblock - (Optional) Do not report the Pblock information when there are
+  some Pblocks on the path.
+
+  -routable_nets - (Optional) Report the number of routable nets traversed as
+  a property of the timing paths returned.
+
+  -slack_lesser_than <arg> - (Optional) Report timing on paths with a
+  calculated slack value less than the specified value.
+
+  -report_unconstrained - (Optional) Report timing on unconstrained paths in
+  the current design. As a default, the report_timing_summary command will
+  not include unconstrained timing paths.
+
+  Tip: In the Vivado IDE, this option must be enabled to report the User
+  Ignored Paths in the Timing report.
+
+  -significant_digits <arg> - (Optional) The number of significant digits in
+  the output results. The valid range is 0 to 3. The default setting is 3
+  significant digits.
+
+  -no_header - (Optional) Do not add header information to the report. This
+  can be useful when returning the timing summary report to a string for
+  further processing.
+
+  -file <arg> - (Optional) Write the report into the specified file. The
+  specified file will be overwritten if one already exists, unless -append is
+  also specified.
+
+  Note: If the path is not specified as part of the file name, the file will
+  be written into the current working directory, or the directory from which
+  the tool was launched.
+
+  -append - (Optional) Append the output of the command to the specified file
+  rather than overwriting it.
+
+  Note: The -append option can only be used with the -file option.
+
+  -name <arg> - (Optional) Specifies the name of the results set for the GUI.
+  Timing summary reports in the GUI can be deleted by the
+  delete_timing_results command.
+
+  -return_string - (Optional) Directs the output to a Tcl string rather than
+  to the standard output. The Tcl string can be captured by a variable
+  definition and parsed or otherwise processed.
+
+  Note: This argument cannot be used with the -file option.
+
+  -warn_on_violation - (Optional) Specify that a Critical Warning will be
+  generated by the Vivado Design Suite when the timing report contains a
+  timing violation.
+
+  -datasheet - (Optional) Generate data sheet information to add to the
+  summary report.
+
+  -cells <arg> - (Option) Generate the timing summary report on the specified
+  hierarchical cells. The details of the report will be based on the
+  specified cells rather than the whole design.
+
+  -rpx <arg> - (Optional) Specify the file name and path of an Xilinx report
+  file (RPX) to write. This is different from writing the report results to a
+  file using the -file argument. The RPX file is an interactive report that
+  contains all the report information and can be reloaded into memory in the
+  Vivado Design Suite using the open_report command. You should add a .rpx
+  file extension to the specified file name, as the Vivado tool will not
+  automatically assign a file extension.
+
+  Note: If the path is not specified as part of the file name, the file will
+  be written into the current working directory, or the directory from which
+  the tool was launched.
+
+  -quiet - (Optional) Execute the command quietly, returning no messages from
+  the command. The command also returns TCL_OK regardless of any errors
+  encountered during execution.
+
+  Note: Any errors encountered on the command-line, while launching the
+  command, will be returned. Only errors occurring inside the command will be
+  trapped.
+
+  -verbose - (Optional) Temporarily override any message limits and return
+  all messages from this command.
+
+  Note: Message limits can be defined with the set_msg_config command.
+
+Examples:
+
+  The following example reports the timing summary of the current design:
+
+    report_timing_summary
+
+  The following example reports the hold timing summary of the current
+  design, including unconstrained paths, with the specified options:
+
+    report_timing_summary -delay_type min -path_type full_clock_expanded \
+       -report_unconstrained -max_paths 2 -nworst 1 -significant_digits 2 \
+       -input_pins -name {timing_6}
+
+See Also:
+
+   *  check_timing
+   *  create_clock
+   *  create_generated_clock
+   *  delete_timing_results
+   *  get_path_groups
+   *  get_timing_paths
+   *  group_path
+   *  open_report
+   *  report_clocks
+   *  report_timing
+   *  set_msg_config
+   *  report_datasheet
+
+# puts [help report_exceptions]
+report_exceptions
+
+Description: 
+Report timing exceptions
+
+Syntax: 
+report_exceptions  [-from <args>] [-rise_from <args>] [-fall_from <args>]
+                   [-to <args>] [-rise_to <args>] [-fall_to <args>]
+                   [-through <args>] [-rise_through <args>]
+                   [-fall_through <args>] [-ignored] [-scope_override]
+                   [-summary] [-coverage] [-ignored_objects] [-count_objects]
+                   [-write_merged_exceptions] [-write_valid_exceptions]
+                   [-no_header] [-file <arg>] [-append] [-return_string]
+                   [-name <arg>] [-quiet] [-verbose]
+
+Usage: 
+  Name                        Description
+  ---------------------------------------
+  [-from]                     From pins, ports, cells or clocks
+  [-rise_from]                Rising from pins, ports, cells or clocks
+  [-fall_from]                Falling from pins, ports, cells  or clocks
+  [-to]                       To pins, ports, cells or clocks
+  [-rise_to]                  Rising to pins, ports, cells or clocks
+  [-fall_to]                  Falling to pins, ports, cells or clocks
+  [-through]                  Through pins, ports, cells or nets
+  [-rise_through]             Rising through pins, ports, cells or nets
+  [-fall_through]             Falling through pins, ports, cells or nets
+  [-ignored]                  Only report exceptions which are fully ignored
+  [-scope_override]           Only report scoped exceptions which are fully 
+                              or partially overriden
+  [-summary]                  Report a summary of all exceptions
+  [-coverage]                 Report the coverage of all timing exceptions
+  [-ignored_objects]          Report the list of ignored startpoints and 
+                              endpoints
+  [-count_objects]            Report the number of objects in the timing 
+                              exceptions
+  [-write_merged_exceptions]  Write merged timing exceptions
+  [-write_valid_exceptions]   Write timing exceptions with the valid objects 
+                              only
+  [-no_header]                Do not generate a report header
+  [-file]                     Filename to output results to. (send output to 
+                              console if -file is not used)
+  [-append]                   Append the results to file, don't overwrite the
+                              results file
+  [-return_string]            Return report as string
+  [-name]                     Output the results to GUI panel with this name
+  [-quiet]                    Ignore command errors
+  [-verbose]                  Suspend message limits during command execution
+
+Categories: 
+Report, Timing
+
+Description:
+
+  Report all timing exceptions applied to setup and hold checks defined by
+  timing constraints in the current design, or report the exceptions on the
+  specified timing paths.
+
+  Timing exceptions can be defined by timing constraints such as
+  set_false_path or set_multicycle_path that change the default assumptions
+  for timing paths in the design.
+
+  The exceptions are reported to the standard output by default, but can be
+  redirected to a file or to a Tcl string variable.
+
+Arguments:
+
+  -from <args> - (Optional) A list of start points on the timing path to
+  report exceptions on.
+
+  -rise_from <args> - (Optional) A list of the start points on the timing
+  path to report exceptions on the rising-edge of the path.
+
+  -fall_from <args> - (Optional) A list of the start points on the timing
+  path to report exceptions on the falling-edge of the path.
+
+  Important: Using the report_exceptions command with -from/-through/-to
+  options only matches timing exceptions that have been defined with the same
+  -from/-through/-to command line options. The specified patterns can be
+  different but the cell, pin, and port objects must also be the same to be
+  reported as an exception.
+
+  -to <args> - (Optional) A list of the end points for the timing path to
+  report exceptions on.
+
+  -rise_to <args> - (Optional) A list of the end points on the timing path to
+  report exceptions on the rising-edge of the path.
+
+  -fall_to <args> - (Optional) A list of the end points on the timing path to
+  report exceptions on the falling-edge of the path.
+
+  -through <args> - (Optional) A list of pins, cell, or nets through which
+  the timing path passes.
+
+  -rise_through <args> - (Optional) A list of pins, cell, or nets through
+  which the rising-edge timing path passes.
+
+  -fall_through <args> - (Optional) Specifies the list of pins, cell, or nets
+  through which the falling-edge timing path passes.
+
+  -ignored - (Optional) Report timing path exceptions in the current design
+  that are fully ignored by the Vivado timing engine. Ignored constraints
+  could be the result of an incorrectly defined constraint, or of missing
+  design objects, or of non-existent path. Timing exceptions that are
+  partially overridden are not reported with this option.
+
+  -scope_override - (Optional) Report scoped timing path exceptions in the
+  current design that are fully or partially overridden by top-level
+  constraints. This option does not report when the scoped constraints are
+  overridden by other scoped constraints whether from the same scope or from
+  a different scope.
+
+  -summary - (Optional) Report a summary of all timing exceptions.
+
+  -coverage - (Optional) Report the coverage of all timing exceptions.
+  Coverage is expressed as a percentage showing the number of pins reached by
+  the timing exception compared to the number of pins specified by the
+  -from/-through/-to options.
+
+  -ignored_objects - (Optional) Report the start points and endpoint objects
+  that are part of timing path exceptions, and ignored by the timing engine.
+
+  -count_objects - (Optional) Returns the number of objects in the exceptions
+  report.
+
+  -write_valid_exceptions - (Optional) Write only the valid timing exceptions
+  to the report. Valid exceptions have valid start points and endpoints.
+
+  -write_merged_exceptions - (Optional) Write the merged timing exceptions.
+  Merged timing exceptions include both the valid and invalid timing
+  exceptions.
+
+  -no_header - (Optional) Do not write a header to the report.
+
+  -file <arg> - (Optional) Write the report into the specified file. By
+  default the timing exceptions are reported to the standard output, or the
+  Tcl console. The specified file will be overwritten if one already exists,
+  unless -append is also specified.
+
+  Note: If the path is not specified as part of the file name, the file will
+  be written into the current working directory, or the directory from which
+  the tool was launched.
+
+  -append - (Optional) Append the output of the command to the specified file
+  rather than overwriting it.
+
+  Note: The -append option can only be used with the -file option.
+
+  -return_string - (Optional) Directs the output to a Tcl string rather than
+  to the standard output. The Tcl string can be captured by a variable
+  definition and parsed or otherwise processed.
+
+  Note: This argument cannot be used with the -file option.
+
+  -name <arg> - (Optional) The name of the report view to display in the
+  Vivado IDE when run in GUI mode. If the name has already been used in an
+  open report view, that view will be closed and a new report opened.
+
+  -quiet - (Optional) Execute the command quietly, returning no messages from
+  the command. The command also returns TCL_OK regardless of any errors
+  encountered during execution.
+
+  Note: Any errors encountered on the command-line, while launching the
+  command, will be returned. Only errors occurring inside the command will be
+  trapped.
+
+  -verbose - (Optional) Temporarily override any message limits and return
+  all messages from this command.
+
+  Note: Message limits can be defined with the set_msg_config command.
+
+Examples:
+
+  Report all timing exceptions in the current design.
+
+    report_exceptions
+
+  Report all timing exceptions ignored or overridden in the current design.
+
+    report_exceptions -ignored
+
+See Also:
+
+   *  create_clock
+   *  create_generated_clock
+   *  report_timing
+   *  report_timing_summary
+   *  set_false_path
+   *  set_input_delay
+   *  set_max_delay
+   *  set_min_delay
+   *  set_multicycle_path
+   *  set_output_delay
+
+# foreach variant {before after} {
+#     create_project -in_memory -part xc7s50csga324-1
+#     if {$variant eq "before"} {
+#         read_verilog "$evidence/CMV300_LvdsDeskew_before.v"
+#     } else {
+#         read_verilog "$root/hdl/CMV300_LvdsDeskew.v"
+#     }
+#     synth_design -top CMV300_LvdsDeskew -mode out_of_context -part xc7s50csga324-1
+#     report_utilization -file "$evidence/deskew_${variant}_utilization.rpt"
+#     puts "STRUCTURE_ONLY_${variant}: CARRY4=[llength [get_cells -hier -filter {REF_NAME == CARRY4}]] LUT=[llength [get_cells -hier -filter {REF_NAME =~ LUT*}]] FF=[llength [get_cells -hier -filter {REF_NAME =~ FD*}]]"
+#     close_project
+# }
+create_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:43 . Memory (MB): peak = 373.668 ; gain = 65.887
+Command: synth_design -top CMV300_LvdsDeskew -mode out_of_context -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 36360
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:16 ; elapsed = 00:00:51 . Memory (MB): peak = 811.488 ; gain = 412.977
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'CMV300_LvdsDeskew' [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203/CMV300_LvdsDeskew_before.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'CMV300_LvdsDeskew' (0#1) [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_timing_fix_20261203/CMV300_LvdsDeskew_before.v:5]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:20 ; elapsed = 00:00:56 . Memory (MB): peak = 901.953 ; gain = 503.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:22 ; elapsed = 00:00:57 . Memory (MB): peak = 901.953 ; gain = 503.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:22 ; elapsed = 00:00:57 . Memory (MB): peak = 901.953 ; gain = 503.441
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:58 . Memory (MB): peak = 901.953 ; gain = 503.441
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 10    
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	               60 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 4     
+	   2 Input   12 Bit        Muxes := 10    
+	   2 Input    2 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:01:19 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:01:19 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:37 ; elapsed = 00:01:20 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    53|
+|2     |LUT1   |     2|
+|3     |LUT2   |     8|
+|4     |LUT3   |    18|
+|5     |LUT4   |    61|
+|6     |LUT5   |   188|
+|7     |LUT6   |    70|
+|8     |FDRE   |   183|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |   583|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+Synthesis Optimization Complete : Time (s): cpu = 00:00:49 ; elapsed = 00:01:33 . Memory (MB): peak = 1089.309 ; gain = 690.797
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1099.406 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 53 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1193.234 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 7bdd789a
+INFO: [Common 17-83] Releasing license: Synthesis
+15 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:55 ; elapsed = 00:02:03 . Memory (MB): peak = 1193.234 ; gain = 819.562
+STRUCTURE_ONLY_before: CARRY4=53 LUT=347 FF=183
+Command: synth_design -top CMV300_LvdsDeskew -mode out_of_context -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:17 ; elapsed = 00:01:28 . Memory (MB): peak = 1227.480 ; gain = 34.246
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'CMV300_LvdsDeskew' [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/hdl/CMV300_LvdsDeskew.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'CMV300_LvdsDeskew' (0#1) [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/hdl/CMV300_LvdsDeskew.v:5]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:23 ; elapsed = 00:01:52 . Memory (MB): peak = 1316.836 ; gain = 123.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:23 ; elapsed = 00:01:54 . Memory (MB): peak = 1316.836 ; gain = 123.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:23 ; elapsed = 00:01:54 . Memory (MB): peak = 1316.836 ; gain = 123.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:23 ; elapsed = 00:01:57 . Memory (MB): peak = 1316.836 ; gain = 123.602
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input    5 Bit       Adders := 5     
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	               60 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input   12 Bit        Muxes := 20    
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:02:33 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:02:34 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:35 ; elapsed = 00:02:34 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT3 |    13|
+|2     |LUT4 |    12|
+|3     |LUT5 |     1|
+|4     |LUT6 |    61|
+|5     |FDRE |   171|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+Synthesis Optimization Complete : Time (s): cpu = 00:00:49 ; elapsed = 00:03:00 . Memory (MB): peak = 1325.879 ; gain = 132.645
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1325.879 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1338.508 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: ba283689
+INFO: [Common 17-83] Releasing license: Synthesis
+10 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:52 ; elapsed = 00:03:17 . Memory (MB): peak = 1338.508 ; gain = 145.273
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {REF_NAME == CARRY4}'.
+STRUCTURE_ONLY_after: CARRY4=0 LUT=87 FF=171
+# exit
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 11:27:32 2026...

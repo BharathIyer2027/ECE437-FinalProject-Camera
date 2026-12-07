@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/hdl/CMV300_WordAlign.v" into library work
+INFO: [VRFC 10-311] analyzing module CMV300_WordAlign
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/sim/tb_word_align.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_word_align

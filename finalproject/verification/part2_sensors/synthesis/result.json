@@ -1,0 +1,22 @@
+{
+  "passed_structural_check": true,
+  "hardware_evidence": false,
+  "target_timing_closure": false,
+  "part": "xc7s50csga324-1",
+  "design_state": "synthesized, not placed/routed",
+  "luts": 2708,
+  "flip_flops": 2714,
+  "ramb36": 4,
+  "latches": 0,
+  "estimated_setup_slack_ns": 3.188,
+  "estimated_hold_slack_ns": 0.13,
+  "unconstrained_input_ports": 83,
+  "unconstrained_output_ports": 321,
+  "sources_sha256": {
+    "hdl/I2C_Master.v": "6408b450b20e19e789c65e0d213dbee7274a9be028bee9b65a9d018f87f01ffc",
+    "hdl/Sensor_Sequencer.v": "d0ec2066c2f96f070317c8b61648ab34267f8779d6b301dfff655c5790a19ccb",
+    "hdl/Sensor_TelemetryFifo.v": "bf77cdbe7782c8e30db6fafc09ca07add8714ac47e6688ee8f7fccdea37dfe34",
+    "hdl/Sensor_Hub.v": "63c0b4a2df740db8e409a8c47ae4b90b1e077ad20ddf332912b7eaf7b431bab5",
+    "vivado/synth_sensor_hub.tcl": "1816a86f5f0362ff4c0fa5c13f911c68f6b52685a9689d16800cf16b9aec90a4"
+  }
+}

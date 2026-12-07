@@ -1,0 +1,13 @@
+{
+  "suite": "capture",
+  "passed": true,
+  "hardware_evidence": false,
+  "sources_sha256": {
+    "build.py": "56af5145dc3aa8541f78bd33509f9dac0ec22967f7895d48675d2a8368133fa4",
+    "hdl\\CMV300_LvdsCapture.v": "ab10d85484c4a661a287503be4731c676185d763cd59a2c3e4af58a0dd35c236",
+    "sim\\tb_lvds_capture.sv": "1dcb9adf983583b67304d724ebe3e977231cc528c26cb2a8980ea5ee1e54c5ea"
+  },
+  "result": [
+    "RESULT: ALL PASS - LVDS capture, 422601 checks, 81687 payloads, 4 EOF tokens"
+  ]
+}

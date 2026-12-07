@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "hardware_evidence": false,
+  "suites": {
+    "align": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS - word alignment, all 12 offsets on data/control patterns, 12846 checks, 2232 decoded words"
+      ],
+      "evidence": "verification/part2_sensors/rtl/align/20261204T080609_328035Z_32cf11",
+      "source_hash_differences": []
+    },
+    "capture": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS - LVDS capture, 422601 checks, 81687 payloads, 4 EOF tokens"
+      ],
+      "evidence": "verification/part2_sensors/rtl/capture/20261204T080631_700782Z_a48464",
+      "source_hash_differences": []
+    },
+    "deskew": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS (5232 lane comparisons, 0 errors; 1049102 arithmetic/state checks, 1048576 offset vectors)"
+      ],
+      "evidence": "verification/part2_sensors/rtl/deskew/20261204T164040_379654Z_9d4d5b",
+      "source_hash_differences": []
+    },
+    "metadata": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS (1200 record-word checks; overflow latch tested)"
+      ],
+      "evidence": "verification/part2_sensors/rtl/metadata/20261204T164122_700579Z_ee76d9",
+      "source_hash_differences": [
+        "hdl/Sensor_Hub.v",
+        "hdl/Sensor_Sequencer.v",
+        "hdl/SensorBoard_Top.v"
+      ],
+      "difference_scope": "Changed sensor modules are compiled as unused definitions but not elaborated by this camera/metadata bench. Final sensor RTL is checked by the sensors suite; all elaborated camera sources match."
+    },
+    "sequence": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS (400 drops, 32-bit ordering, restart flush)"
+      ],
+      "evidence": "verification/part2_sensors/rtl/sequence/20261204T164147_159117Z_2a7cad",
+      "source_hash_differences": []
+    },
+    "packer": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS - packer contract, 335378 cycles checked, 79056 full-frame entries"
+      ],
+      "evidence": "verification/part2_sensors/rtl/packer/20261204T164203_812791Z_34cab1",
+      "source_hash_differences": []
+    },
+    "parallel": {
+      "passed": true,
+      "result": [
+        "TB: finished (parallel build), 0 failure(s)  ->  RESULT: ALL PASS"
+      ],
+      "evidence": "verification/part2_sensors/rtl/parallel/20261204T164218_368887Z_ede41b",
+      "source_hash_differences": [
+        "hdl/Sensor_Hub.v",
+        "hdl/Sensor_Sequencer.v",
+        "hdl/SensorBoard_Top.v"
+      ],
+      "difference_scope": "Changed sensor modules are compiled as unused definitions but not elaborated by this camera/metadata bench. Final sensor RTL is checked by the sensors suite; all elaborated camera sources match."
+    },
+    "lvds": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS (0 failures)"
+      ],
+      "evidence": "verification/part2_sensors/rtl/lvds/20261204T164555_433155Z_a37285",
+      "source_hash_differences": [
+        "hdl/Sensor_Hub.v",
+        "hdl/Sensor_Sequencer.v"
+      ],
+      "difference_scope": "Changed sensor modules are compiled as unused definitions but not elaborated by this camera/metadata bench. Final sensor RTL is checked by the sensors suite; all elaborated camera sources match."
+    },
+    "i2c": {
+      "passed": true,
+      "result": [
+        "2522651000  TB: finished, 0 failure(s)  ->  RESULT: ALL PASS"
+      ],
+      "evidence": "verification/part2_sensors/rtl/i2c/20261204T172130_978034Z_f594d1",
+      "source_hash_differences": []
+    },
+    "i2c_faults": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS; 1963 pin/protocol/state checks, 0 failures"
+      ],
+      "evidence": "verification/part2_sensors/rtl/i2c_faults/20261204T172152_254745Z_7f0470",
+      "source_hash_differences": []
+    },
+    "sensors": {
+      "passed": true,
+      "result": [
+        "RESULT: ALL PASS; 2621 sensor/ownership/record checks, 0 failures"
+      ],
+      "evidence": "verification/part2_sensors/rtl/sensors/20261204T172210_732645Z_5e1498",
+      "source_hash_differences": []
+    }
+  }
+}

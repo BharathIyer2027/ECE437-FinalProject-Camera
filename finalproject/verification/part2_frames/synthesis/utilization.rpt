@@ -1,0 +1,82 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Sat Dec  5 14:45:58 2026
+| Host         : BharsYoga running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/verification/part2_frames/synthesis/utilization.rpt
+| Design       : CMV300_FrameTimeline
+| Device       : xc7s50csga324-1
+| Speed File   : -1
+| Design State : Synthesized
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|                    Instance                    |                Module               | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| CMV300_FrameTimeline                           |                               (top) |        696 |        696 |       0 |    0 | 1120 |     12 |      0 |          0 |
+|   (CMV300_FrameTimeline)                       |                               (top) |        117 |        117 |       0 |    0 |  368 |      0 |      0 |          0 |
+|   u_boundary                                   |     CMV300_TimelineQueue__xdcDup__1 |        141 |        141 |       0 |    0 |  205 |      4 |      0 |          0 |
+|     (u_boundary)                               |     CMV300_TimelineQueue__xdcDup__1 |          5 |          5 |       0 |    0 |    2 |      0 |      0 |          0 |
+|     u_fifo                                     |           xpm_fifo_async__xdcDup__1 |        136 |        136 |       0 |    0 |  203 |      4 |      0 |          0 |
+|       (u_fifo)                                 |           xpm_fifo_async__xdcDup__1 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       gnuram_async_fifo.xpm_fifo_base_inst     |            xpm_fifo_base__xdcDup__1 |        136 |        136 |       0 |    0 |  203 |      4 |      0 |          0 |
+|         (gnuram_async_fifo.xpm_fifo_base_inst) |            xpm_fifo_base__xdcDup__1 |          7 |          7 |       0 |    0 |   33 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rd_pntr_cdc_dc_inst       |     xpm_cdc_gray__parameterized1__2 |          9 |          9 |       0 |    0 |   21 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rd_pntr_cdc_inst          |                     xpm_cdc_gray__5 |          8 |          8 |       0 |    0 |   18 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rpw_gray_reg              |                  xpm_fifo_reg_vec_4 |          5 |          5 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rpw_gray_reg_dc           |  xpm_fifo_reg_vec__parameterized0_5 |          0 |          0 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wpr_gray_reg              |                  xpm_fifo_reg_vec_6 |          2 |          2 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wpr_gray_reg_dc           |  xpm_fifo_reg_vec__parameterized0_7 |          5 |          5 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wr_pntr_cdc_dc_inst       |     xpm_cdc_gray__parameterized0__2 |          9 |          9 |       0 |    0 |   35 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wr_pntr_cdc_inst          |                     xpm_cdc_gray__4 |          8 |          8 |       0 |    0 |   18 |      0 |      0 |          0 |
+|         gen_fwft.rdpp1_inst                    |                  xpm_counter_updn_8 |          6 |          6 |       0 |    0 |    2 |      0 |      0 |          0 |
+|         gen_sdpram.xpm_memory_base_inst        |                  xpm_memory_base__2 |          0 |          0 |       0 |    0 |    0 |      4 |      0 |          0 |
+|         rdp_inst                               |  xpm_counter_updn__parameterized0_9 |         24 |         24 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         rdpp1_inst                             | xpm_counter_updn__parameterized1_10 |          9 |          9 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         rst_d1_inst                            |                 xpm_fifo_reg_bit_11 |          2 |          2 |       0 |    0 |    1 |      0 |      0 |          0 |
+|         wrp_inst                               | xpm_counter_updn__parameterized0_12 |         13 |         13 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         wrpp1_inst                             | xpm_counter_updn__parameterized1_13 |         11 |         11 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         wrpp2_inst                             | xpm_counter_updn__parameterized2_14 |          5 |          5 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         xpm_fifo_rst_inst                      |             xpm_fifo_rst__xdcDup__1 |         20 |         20 |       0 |    0 |   17 |      0 |      0 |          0 |
+|           (xpm_fifo_rst_inst)                  |             xpm_fifo_rst__xdcDup__1 |         20 |         20 |       0 |    0 |   13 |      0 |      0 |          0 |
+|           gen_rst_ic.rrst_wr_inst              |                 xpm_cdc_sync_rst__5 |          0 |          0 |       0 |    0 |    2 |      0 |      0 |          0 |
+|           gen_rst_ic.wrst_rd_inst              |                 xpm_cdc_sync_rst__4 |          0 |          0 |       0 |    0 |    2 |      0 |      0 |          0 |
+|   u_mapping                                    |                CMV300_TimelineQueue |        158 |        158 |       0 |    0 |  205 |      4 |      0 |          0 |
+|     (u_mapping)                                |                CMV300_TimelineQueue |         22 |         22 |       0 |    0 |    2 |      0 |      0 |          0 |
+|     u_fifo                                     |                      xpm_fifo_async |        136 |        136 |       0 |    0 |  203 |      4 |      0 |          0 |
+|       (u_fifo)                                 |                      xpm_fifo_async |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       gnuram_async_fifo.xpm_fifo_base_inst     |                       xpm_fifo_base |        136 |        136 |       0 |    0 |  203 |      4 |      0 |          0 |
+|         (gnuram_async_fifo.xpm_fifo_base_inst) |                       xpm_fifo_base |          7 |          7 |       0 |    0 |   33 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rd_pntr_cdc_dc_inst       |        xpm_cdc_gray__parameterized1 |          9 |          9 |       0 |    0 |   21 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rd_pntr_cdc_inst          |                        xpm_cdc_gray |          8 |          8 |       0 |    0 |   18 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rpw_gray_reg              |                    xpm_fifo_reg_vec |          5 |          5 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         gen_cdc_pntr.rpw_gray_reg_dc           |    xpm_fifo_reg_vec__parameterized0 |          0 |          0 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wpr_gray_reg              |                  xpm_fifo_reg_vec_0 |          2 |          2 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wpr_gray_reg_dc           |  xpm_fifo_reg_vec__parameterized0_1 |          5 |          5 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wr_pntr_cdc_dc_inst       |        xpm_cdc_gray__parameterized0 |          9 |          9 |       0 |    0 |   35 |      0 |      0 |          0 |
+|         gen_cdc_pntr.wr_pntr_cdc_inst          |                     xpm_cdc_gray__6 |          8 |          8 |       0 |    0 |   18 |      0 |      0 |          0 |
+|         gen_fwft.rdpp1_inst                    |                    xpm_counter_updn |          6 |          6 |       0 |    0 |    2 |      0 |      0 |          0 |
+|         gen_sdpram.xpm_memory_base_inst        |                     xpm_memory_base |          0 |          0 |       0 |    0 |    0 |      4 |      0 |          0 |
+|         rdp_inst                               |    xpm_counter_updn__parameterized0 |         24 |         24 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         rdpp1_inst                             |    xpm_counter_updn__parameterized1 |          9 |          9 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         rst_d1_inst                            |                    xpm_fifo_reg_bit |          2 |          2 |       0 |    0 |    1 |      0 |      0 |          0 |
+|         wrp_inst                               |  xpm_counter_updn__parameterized0_2 |         13 |         13 |       0 |    0 |    7 |      0 |      0 |          0 |
+|         wrpp1_inst                             |  xpm_counter_updn__parameterized1_3 |         11 |         11 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         wrpp2_inst                             |    xpm_counter_updn__parameterized2 |          5 |          5 |       0 |    0 |    6 |      0 |      0 |          0 |
+|         xpm_fifo_rst_inst                      |                        xpm_fifo_rst |         20 |         20 |       0 |    0 |   17 |      0 |      0 |          0 |
+|           (xpm_fifo_rst_inst)                  |                        xpm_fifo_rst |         20 |         20 |       0 |    0 |   13 |      0 |      0 |          0 |
+|           gen_rst_ic.rrst_wr_inst              |                    xpm_cdc_sync_rst |          0 |          0 |       0 |    0 |    2 |      0 |      0 |          0 |
+|           gen_rst_ic.wrst_rd_inst              |                 xpm_cdc_sync_rst__6 |          0 |          0 |       0 |    0 |    2 |      0 |      0 |          0 |
+|   u_output                                     |                Sensor_TelemetryFifo |        280 |        280 |       0 |    0 |  342 |      4 |      0 |          0 |
++------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+
+

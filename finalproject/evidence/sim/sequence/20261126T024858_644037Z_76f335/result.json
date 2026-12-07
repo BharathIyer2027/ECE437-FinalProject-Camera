@@ -1,0 +1,13 @@
+{
+  "suite": "sequence",
+  "passed": true,
+  "hardware_evidence": false,
+  "sources_sha256": {
+    "build.py": "0c3780a7598715bd73b22e99f3229eb972f91fdb0dd12c5d3d138e727cba9cf6",
+    "hdl\\CMV300_FrameRing.v": "ac26a0621d20d04ceb3d93f0002a2bbe66303974d2da3178a5c8eb41d5daaa45",
+    "sim\\tb_ring_sequence.sv": "35bca36282437ac74247cf47aed2562928c9684faa24f2dada9b6c56ccfecabb"
+  },
+  "result": [
+    "RESULT: ALL PASS (400 drops, 32-bit ordering, restart flush)"
+  ]
+}

@@ -1,0 +1,2 @@
+# Keep capture RTL byte-identical across milestone demonstrations/checkouts.
+hdl/CMV300_Capture.v -text

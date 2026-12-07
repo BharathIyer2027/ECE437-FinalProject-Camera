@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/hdl/CMV300_Capture.v" into library work
+INFO: [VRFC 10-311] analyzing module CMV300_Capture
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/ExternalFiles/SensorBoard_CMV300_Capture/SensorBoard_CMV300_Capture/sim/tb_cmv300_packer.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_cmv300_packer

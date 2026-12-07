@@ -1,0 +1,14 @@
+{
+  "suite": "motor",
+  "passed": true,
+  "hardware_evidence": false,
+  "simulation_work_dir": "C:\\Users\\mail4\\AppData\\Local\\Temp\\ece437_motor_dldt2os3",
+  "sources_sha256": {
+    "build.py": "23bac74aeb6a490d93017a87f4e43e04044c46caf8f9afb6fad7d80cab308836",
+    "hdl\\Motor_Controller.v": "c4bbfb46537fc0e7452aeb0a97062219e52d54393aa227d7b9fe7f70379e3d00",
+    "sim\\tb_motor_controller.sv": "01e6dcf0ad96cebfecc050f256b25da9463b19fbfb3dfb97a255becff556a344"
+  },
+  "result": [
+    "RESULT: ALL PASS (16 checks)"
+  ]
+}

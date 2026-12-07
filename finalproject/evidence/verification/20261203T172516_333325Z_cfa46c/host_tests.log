@@ -1,0 +1,18 @@
+test_clock40_preserved_in_reused_start (test_part1.OfflineTests.test_clock40_preserved_in_reused_start) ... ok
+test_eye_interval_not_circular_and_span_not_sample_count (test_part1.OfflineTests.test_eye_interval_not_circular_and_span_not_sample_count) ... ok
+test_full_frame_packed_lane_order (test_part1.OfflineTests.test_full_frame_packed_lane_order) ... ok
+test_linear_fit_known_units (test_part1.OfflineTests.test_linear_fit_known_units) ... ok
+test_manual_read_waits_for_new_metadata_before_image (test_part1.OfflineTests.test_manual_read_waits_for_new_metadata_before_image) ... ok
+test_metadata_32bit_sequences_and_gaps (test_part1.OfflineTests.test_metadata_32bit_sequences_and_gaps) ... ok
+test_metadata_bad_magic_geometry_and_short_read (test_part1.OfflineTests.test_metadata_bad_magic_geometry_and_short_read) ... ok
+test_metadata_duplicate_rejected (test_part1.OfflineTests.test_metadata_duplicate_rejected) ... ok
+test_metadata_rollover (test_part1.OfflineTests.test_metadata_rollover) ... ok
+test_parallel_unpack_does_not_deinterleave (test_part1.OfflineTests.test_parallel_unpack_does_not_deinterleave) ... ok
+test_qe_scales_with_exposure_lux_and_gain (test_part1.OfflineTests.test_qe_scales_with_exposure_lux_and_gain) ... ok
+test_unsigned_subtraction_and_spatial_noise (test_part1.OfflineTests.test_unsigned_subtraction_and_spatial_noise) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.258s
+
+OK
+no LVDS tap calibration yet - running the eye scan once (build/lvds_taps.json)

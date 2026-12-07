@@ -1,0 +1,7 @@
+# Use the Python version matching the installed FrontPanel native API.
+# Set OK_API_PATH to its directory containing ok.py and the native extension.
+# Do not install an unrelated PyPI package named "ok".
+# Fast frame unpacking, pattern verification and statistics:
+numpy
+# Milestone 3 drop plot (PNG and PDF):
+matplotlib

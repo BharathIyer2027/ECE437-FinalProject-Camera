@@ -1,0 +1,13 @@
+{
+  "suite": "packer",
+  "passed": true,
+  "hardware_evidence": false,
+  "sources_sha256": {
+    "build.py": "56af5145dc3aa8541f78bd33509f9dac0ec22967f7895d48675d2a8368133fa4",
+    "ExternalFiles\\SensorBoard_CMV300_Capture\\SensorBoard_CMV300_Capture\\sim\\tb_cmv300_packer.v": "9d4d46a21d0c533c3e963f17346f0282a2c459d99a908a9d6d789437694c9526",
+    "hdl\\CMV300_Capture.v": "16193b3032733fe4aaad81a6674ab0f13d5eec0105084fa70a177b34ae5e4817"
+  },
+  "result": [
+    "RESULT: ALL PASS - packer contract, 335378 cycles checked, 79056 full-frame entries"
+  ]
+}

@@ -1,0 +1,14 @@
+usage: part2.py [-h] {acquire,analyze} ...
+
+Part 2 sensor lab tools. Frame markers/motor/tracking remain separate
+milestones.
+
+positional arguments:
+  {acquire,analyze}
+    acquire          configure/read sensors; optionally interleave camera
+                     streaming
+    analyze          recompute rates and plot an interval histogram from saved
+                     raw telemetry
+
+options:
+  -h, --help         show this help message and exit

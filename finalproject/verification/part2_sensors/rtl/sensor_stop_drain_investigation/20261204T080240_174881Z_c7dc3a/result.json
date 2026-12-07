@@ -1,0 +1,16 @@
+{
+  "suite": "sensors",
+  "passed": false,
+  "hardware_evidence": false,
+  "simulation_work_dir": "C:\\Users\\mail4\\AppData\\Local\\Temp\\ece437_sensors_qcs8usg7",
+  "sources_sha256": {
+    "build.py": "6ebcfd93fd07ea738c56bc8e422bf4b593a69e3632d9bbb9618f684f62cdc4b9",
+    "hdl\\I2C_Master.v": "6e7e35f031a556bd5922d0703ff0c00d34bdb67cf3ce2f179e24bf5cb3caf07a",
+    "hdl\\Sensor_Hub.v": "6aa378e91db00bb3d03a16061cc0f354f9d9facefd282849787f8f1eac330829",
+    "hdl\\Sensor_Sequencer.v": "e7971100950229249c4322e3090fd4111a7ad059c325e2faca5c97bee0c45cd0",
+    "hdl\\Sensor_TelemetryFifo.v": "60bcb60ad2a40c71d249eb9c55c92a92cb455677a56428b53f53aee7151b7926",
+    "sim\\sensor_i2c_target.sv": "00801b8297b5cf4c1fb814517e7b2bccc8da17fa3b12874ecaf7af48dfb21b89",
+    "sim\\tb_sensor_hub.sv": "8db02813ff20c235f9e2d25ec56eada818b6eb6e8683567643e35aa8e0082289"
+  },
+  "error": "Missing clean testbench PASS; inspect C:\\Users\\mail4\\OneDrive\\Desktop\\School\\ece437\\FinalProject\\build\\part2\\finalproject\\build\\sim\\sensors\\20261204T080240_174881Z_c7dc3a\\simulate.log"
+}

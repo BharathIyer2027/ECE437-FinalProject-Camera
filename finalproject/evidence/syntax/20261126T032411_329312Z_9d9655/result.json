@@ -1,0 +1,19 @@
+{
+  "hardware_evidence": false,
+  "passed": true,
+  "sources_sha256": {
+    "build.py": "888560d0e90477caee12a90e1b08fef7b18d32a65539fea2e66bda10143e9ffe",
+    "hdl\\SensorBoard_Top.v": "f13700255aa295ec2bfbd5be06348ee7a866b74160e7c0df4c228151f3cb6115"
+  },
+  "steps": [
+    {
+      "mode": "parallel",
+      "passed": true
+    },
+    {
+      "mode": "lvds",
+      "passed": true
+    }
+  ],
+  "simulation_work_dir": "C:\\Users\\mail4\\AppData\\Local\\Temp\\ece437_top_syntax_38fyy559"
+}

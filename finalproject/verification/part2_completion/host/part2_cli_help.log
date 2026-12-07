@@ -1,0 +1,15 @@
+usage: part2.py [-h] {acquire,analyze,analyze-tracking} ...
+
+Part 2 sensor, frame-timeline, and optional tracking acquisition.
+
+positional arguments:
+  {acquire,analyze,analyze-tracking}
+    acquire             configure/read sensors; optionally interleave camera
+                        streaming
+    analyze             recompute rates and plot an interval histogram from
+                        saved raw telemetry
+    analyze-tracking    join capture IDs to applied-command events and
+                        summarize image error/latency
+
+options:
+  -h, --help            show this help message and exit

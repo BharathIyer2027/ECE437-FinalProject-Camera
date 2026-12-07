@@ -1,0 +1,53 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Thu Dec  3 12:19:58 2026
+| Host         : BharsYoga running 64-bit major release  (build 9200)
+| Command      : report_clocks -file C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_audit_20261203/probe_clocks.rpt
+| Design       : phy_probe
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock   Period(ns)  Waveform(ns)   Attributes  Sources
+ref200  5.000       {0.000 2.500}  P           {refclk}
+serial  4.167       {0.000 2.083}  P           {cp}
+rx_clk  12.501      {0.000 4.167}  P,G,A       {divider/O}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : rx_clk
+Master Source       : divider/I
+Master Clock        : serial
+Edges               : {1 2 3}
+Edge Shifts(ns)     : {0.000 2.083 8.334}
+Generated Sources   : {divider/O}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+

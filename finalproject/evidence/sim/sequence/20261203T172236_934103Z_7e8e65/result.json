@@ -1,0 +1,14 @@
+{
+  "suite": "sequence",
+  "passed": true,
+  "hardware_evidence": false,
+  "simulation_work_dir": "C:\\Users\\mail4\\AppData\\Local\\Temp\\ece437_sequence_pfu9vlsx",
+  "sources_sha256": {
+    "build.py": "826af62ae4a3634295864bfefcb3c723f817761ed1a1585ea2b9d2b711b97100",
+    "hdl\\CMV300_FrameRing.v": "ac26a0621d20d04ceb3d93f0002a2bbe66303974d2da3178a5c8eb41d5daaa45",
+    "sim\\tb_ring_sequence.sv": "35bca36282437ac74247cf47aed2562928c9684faa24f2dada9b6c56ccfecabb"
+  },
+  "result": [
+    "RESULT: ALL PASS (400 drops, 32-bit ordering, restart flush)"
+  ]
+}

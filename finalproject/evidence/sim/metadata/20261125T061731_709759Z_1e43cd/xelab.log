@@ -1,0 +1,27 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -a -R -O3 -debug typical -top tb_frame_metadata -top glbl -L unisims_ver -L secureip -snapshot tb_frame_metadata 
+Multi-threading is on. Using 14 slave threads.
+WARNING: [XSIM 43-4443] Standalone mode does not support debug levels
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.xpm_cdc_sync_rst(DEST_SYNC_FF=2,...
+Compiling module work.xpm_fifo_rst(COMMON_CLOCK=0)
+Compiling module work.xpm_fifo_reg_bit
+Compiling module work.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module work.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module work.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module work.xpm_cdc_gray(DEST_SYNC_FF=2,INIT...
+Compiling module work.xpm_fifo_reg_vec(REG_WIDTH=11)
+Compiling module work.xpm_cdc_gray(DEST_SYNC_FF=2,INIT...
+Compiling module work.xpm_fifo_reg_vec(REG_WIDTH=12)
+Compiling module work.xpm_fifo_base(COMMON_CLOCK=0,FIF...
+Compiling module work.xpm_fifo_async(FIFO_MEMORY_TYPE=...
+Compiling module work.CMV300_FrameMetadata
+Compiling module work.tb_frame_metadata
+Compiling module work.glbl
+Built simulation snapshot tb_frame_metadata

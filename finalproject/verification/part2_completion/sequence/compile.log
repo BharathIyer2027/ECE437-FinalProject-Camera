@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/CMV300_FrameRing.v" into library work
+INFO: [VRFC 10-311] analyzing module CMV300_FrameRing
+WARNING: [VRFC 10-8426] non-net output port 'read_capture_id' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/CMV300_FrameRing.v:52]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_ring_sequence.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_ring_sequence

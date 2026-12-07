@@ -1,0 +1,18 @@
+{
+  "lux": null,
+  "reflectance": 0.9,
+  "transmission": 0.8,
+  "f_number": 2.8,
+  "efficacy_lm_w": 300,
+  "wavelength_nm": 550,
+  "pixel_um": 7.4,
+  "relative_uncertainty": {
+    "lux": 0.1,
+    "reflectance": 0.1,
+    "transmission": 0.2,
+    "f_number": 0.05,
+    "efficacy_lm_w": 0.5,
+    "wavelength_nm": 0.1
+  },
+  "notes": "EXAMPLE ASSUMPTIONS, NOT MEASURED. Fill measured lux, actual lens f-number, source spectrum assumptions and justified uncertainties before using. The CLI rejects null lux. Relative uncertainty values are fractions, not percentages."
+}

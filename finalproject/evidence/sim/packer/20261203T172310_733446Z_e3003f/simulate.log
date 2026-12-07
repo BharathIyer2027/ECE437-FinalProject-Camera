@@ -1,0 +1,16 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -a -R -O3 -debug typical -top tb_cmv300_packer -snapshot tb_cmv300_packer 
+Multi-threading is on. Using 14 slave threads.
+WARNING: [XSIM 43-4443] Standalone mode does not support debug levels
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.CMV300_Capture
+Compiling module work.tb_cmv300_packer
+Built simulation snapshot tb_cmv300_packer
+RESULT: ALL PASS - packer contract, 335378 cycles checked, 79056 full-frame entries
+$finish called at time : 13415141 ns : File "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/ExternalFiles/SensorBoard_CMV300_Capture/SensorBoard_CMV300_Capture/sim/tb_cmv300_packer.v" Line 116

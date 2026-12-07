@@ -1,0 +1,616 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Thu Dec  3 18:50:38 2026
+| Host         : BharsYoga running 64-bit major release  (build 9200)
+| Command      : report_timing -from [get_ports p] -delay_type max -max_paths 10 -nworst 10 -path_type full_clock_expanded -input_pins -file C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_phy_repair_20261203/regional_fb/phase0_max.rpt
+| Design       : mmcm_probe
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -2.107ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (falling edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.083ns  (io_raw fall@2.083ns - serial rise@0.000ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 0.534 - 2.083 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial rise edge)     0.000     0.000 r  
+                         input delay                  0.600     0.600    
+    U11                                               0.000     0.600 r  p (IN)
+                         net (fo=0)                   0.000     0.600    lane/p
+    U11                                                               r  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     1.515 r  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     1.515    lane/serial
+    IDELAY_X0Y2                                                       r  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     2.331 r  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     2.331    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw fall edge)     2.083     2.083 f  
+    N15                                               0.000     2.083 f  cp (IN)
+                         net (fo=0)                   0.000     2.083    cp
+    N15                                                               f  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     2.950 f  clock_input/O
+                         net (fo=1, routed)           1.162     4.112    serial_clk
+    MMCME2_ADV_X0Y0                                                   f  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174    -2.062 f  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871    -1.191    io_raw
+    BUFIO_X0Y1                                                        f  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     0.240 f  io_buffer/O
+                         net (fo=2, routed)           0.294     0.534    lane/CLKB0
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLKB  (IS_INVERTED)
+                         clock pessimism              0.000     0.534    
+                         clock uncertainty           -0.146     0.389    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLKB_DDLY)
+                                                     -0.165     0.224    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          0.224    
+                         arrival time                          -2.331    
+  -------------------------------------------------------------------
+                         slack                                 -2.107    
+
+Slack (VIOLATED) :        -2.107ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (falling edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.083ns  (io_raw fall@2.083ns - serial rise@0.000ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 0.534 - 2.083 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial rise edge)     0.000     0.000 r  
+                         input delay                  0.600     0.600    
+    U11                                               0.000     0.600 f  p (IN)
+                         net (fo=0)                   0.000     0.600    lane/p
+    U11                                                               f  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     1.515 f  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     1.515    lane/serial
+    IDELAY_X0Y2                                                       f  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     2.331 f  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     2.331    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    f  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw fall edge)     2.083     2.083 f  
+    N15                                               0.000     2.083 f  cp (IN)
+                         net (fo=0)                   0.000     2.083    cp
+    N15                                                               f  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     2.950 f  clock_input/O
+                         net (fo=1, routed)           1.162     4.112    serial_clk
+    MMCME2_ADV_X0Y0                                                   f  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174    -2.062 f  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871    -1.191    io_raw
+    BUFIO_X0Y1                                                        f  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     0.240 f  io_buffer/O
+                         net (fo=2, routed)           0.294     0.534    lane/CLKB0
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLKB  (IS_INVERTED)
+                         clock pessimism              0.000     0.534    
+                         clock uncertainty           -0.146     0.389    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLKB_DDLY)
+                                                     -0.165     0.224    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          0.224    
+                         arrival time                          -2.331    
+  -------------------------------------------------------------------
+                         slack                                 -2.107    
+
+Slack (VIOLATED) :        -1.908ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (rising edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.083ns  (io_raw rise@4.167ns - serial fall@2.083ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 2.618 - 4.167 ) 
+    Source Clock Delay      (SCD):    0.000ns = ( 2.083 - 2.083 ) 
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial fall edge)     2.083     2.083 f  
+                         input delay                  0.600     2.683    
+    U11                                               0.000     2.683 r  p (IN)
+                         net (fo=0)                   0.000     2.683    lane/p
+    U11                                                               r  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     3.598 r  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     3.598    lane/serial
+    IDELAY_X0Y2                                                       r  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     4.414 r  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     4.414    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw rise edge)     4.167     4.167 r  
+    N15                                               0.000     4.167 r  cp (IN)
+                         net (fo=0)                   0.000     4.167    cp
+    N15                                                               r  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     5.033 r  clock_input/O
+                         net (fo=1, routed)           1.162     6.195    serial_clk
+    MMCME2_ADV_X0Y0                                                   r  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174     0.021 r  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871     0.892    io_raw
+    BUFIO_X0Y1                                                        r  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     2.323 r  io_buffer/O
+                         net (fo=2, routed)           0.294     2.618    lane/io_clk
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLK
+                         clock pessimism              0.000     2.618    
+                         clock uncertainty           -0.146     2.472    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLK_DDLY)
+                                                      0.034     2.506    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          2.506    
+                         arrival time                          -4.414    
+  -------------------------------------------------------------------
+                         slack                                 -1.908    
+
+Slack (VIOLATED) :        -1.908ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (rising edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.083ns  (io_raw rise@4.167ns - serial fall@2.083ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 2.618 - 4.167 ) 
+    Source Clock Delay      (SCD):    0.000ns = ( 2.083 - 2.083 ) 
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial fall edge)     2.083     2.083 f  
+                         input delay                  0.600     2.683    
+    U11                                               0.000     2.683 f  p (IN)
+                         net (fo=0)                   0.000     2.683    lane/p
+    U11                                                               f  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     3.598 f  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     3.598    lane/serial
+    IDELAY_X0Y2                                                       f  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     4.414 f  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     4.414    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    f  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw rise edge)     4.167     4.167 r  
+    N15                                               0.000     4.167 r  cp (IN)
+                         net (fo=0)                   0.000     4.167    cp
+    N15                                                               r  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     5.033 r  clock_input/O
+                         net (fo=1, routed)           1.162     6.195    serial_clk
+    MMCME2_ADV_X0Y0                                                   r  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174     0.021 r  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871     0.892    io_raw
+    BUFIO_X0Y1                                                        r  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     2.323 r  io_buffer/O
+                         net (fo=2, routed)           0.294     2.618    lane/io_clk
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLK
+                         clock pessimism              0.000     2.618    
+                         clock uncertainty           -0.146     2.472    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLK_DDLY)
+                                                      0.034     2.506    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          2.506    
+                         arrival time                          -4.414    
+  -------------------------------------------------------------------
+                         slack                                 -1.908    
+
+Slack (VIOLATED) :        -0.023ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (falling edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.167ns  (io_raw fall@6.250ns - serial fall@2.083ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 4.701 - 6.250 ) 
+    Source Clock Delay      (SCD):    0.000ns = ( 2.083 - 2.083 ) 
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial fall edge)     2.083     2.083 f  
+                         input delay                  0.600     2.683    
+    U11                                               0.000     2.683 r  p (IN)
+                         net (fo=0)                   0.000     2.683    lane/p
+    U11                                                               r  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     3.598 r  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     3.598    lane/serial
+    IDELAY_X0Y2                                                       r  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     4.414 r  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     4.414    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw fall edge)     6.250     6.250 f  
+    N15                                               0.000     6.250 f  cp (IN)
+                         net (fo=0)                   0.000     6.250    cp
+    N15                                                               f  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     7.117 f  clock_input/O
+                         net (fo=1, routed)           1.162     8.279    serial_clk
+    MMCME2_ADV_X0Y0                                                   f  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174     2.105 f  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871     2.976    io_raw
+    BUFIO_X0Y1                                                        f  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     4.407 f  io_buffer/O
+                         net (fo=2, routed)           0.294     4.701    lane/CLKB0
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLKB  (IS_INVERTED)
+                         clock pessimism              0.000     4.701    
+                         clock uncertainty           -0.146     4.556    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLKB_DDLY)
+                                                     -0.165     4.391    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          4.391    
+                         arrival time                          -4.414    
+  -------------------------------------------------------------------
+                         slack                                 -0.023    
+
+Slack (VIOLATED) :        -0.023ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (falling edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.167ns  (io_raw fall@6.250ns - serial fall@2.083ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 4.701 - 6.250 ) 
+    Source Clock Delay      (SCD):    0.000ns = ( 2.083 - 2.083 ) 
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial fall edge)     2.083     2.083 f  
+                         input delay                  0.600     2.683    
+    U11                                               0.000     2.683 f  p (IN)
+                         net (fo=0)                   0.000     2.683    lane/p
+    U11                                                               f  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     3.598 f  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     3.598    lane/serial
+    IDELAY_X0Y2                                                       f  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     4.414 f  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     4.414    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    f  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw fall edge)     6.250     6.250 f  
+    N15                                               0.000     6.250 f  cp (IN)
+                         net (fo=0)                   0.000     6.250    cp
+    N15                                                               f  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     7.117 f  clock_input/O
+                         net (fo=1, routed)           1.162     8.279    serial_clk
+    MMCME2_ADV_X0Y0                                                   f  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174     2.105 f  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871     2.976    io_raw
+    BUFIO_X0Y1                                                        f  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     4.407 f  io_buffer/O
+                         net (fo=2, routed)           0.294     4.701    lane/CLKB0
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLKB  (IS_INVERTED)
+                         clock pessimism              0.000     4.701    
+                         clock uncertainty           -0.146     4.556    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLKB_DDLY)
+                                                     -0.165     4.391    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          4.391    
+                         arrival time                          -4.414    
+  -------------------------------------------------------------------
+                         slack                                 -0.023    
+
+Slack (MET) :             0.176ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (rising edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.167ns  (io_raw rise@4.167ns - serial rise@0.000ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 2.618 - 4.167 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial rise edge)     0.000     0.000 r  
+                         input delay                  0.600     0.600    
+    U11                                               0.000     0.600 r  p (IN)
+                         net (fo=0)                   0.000     0.600    lane/p
+    U11                                                               r  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     1.515 r  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     1.515    lane/serial
+    IDELAY_X0Y2                                                       r  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     2.331 r  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     2.331    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw rise edge)     4.167     4.167 r  
+    N15                                               0.000     4.167 r  cp (IN)
+                         net (fo=0)                   0.000     4.167    cp
+    N15                                                               r  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     5.033 r  clock_input/O
+                         net (fo=1, routed)           1.162     6.195    serial_clk
+    MMCME2_ADV_X0Y0                                                   r  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174     0.021 r  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871     0.892    io_raw
+    BUFIO_X0Y1                                                        r  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     2.323 r  io_buffer/O
+                         net (fo=2, routed)           0.294     2.618    lane/io_clk
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLK
+                         clock pessimism              0.000     2.618    
+                         clock uncertainty           -0.146     2.472    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLK_DDLY)
+                                                      0.034     2.506    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          2.506    
+                         arrival time                          -2.331    
+  -------------------------------------------------------------------
+                         slack                                  0.176    
+
+Slack (MET) :             0.176ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (rising edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.167ns  (io_raw rise@4.167ns - serial rise@0.000ns)
+  Data Path Delay:        1.731ns  (logic 1.731ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -1.549ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.549ns = ( 2.618 - 4.167 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial rise edge)     0.000     0.000 r  
+                         input delay                  0.600     0.600    
+    U11                                               0.000     0.600 f  p (IN)
+                         net (fo=0)                   0.000     0.600    lane/p
+    U11                                                               f  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.915     1.515 f  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     1.515    lane/serial
+    IDELAY_X0Y2                                                       f  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.816     2.331 f  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     2.331    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    f  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw rise edge)     4.167     4.167 r  
+    N15                                               0.000     4.167 r  cp (IN)
+                         net (fo=0)                   0.000     4.167    cp
+    N15                                                               r  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.866     5.033 r  clock_input/O
+                         net (fo=1, routed)           1.162     6.195    serial_clk
+    MMCME2_ADV_X0Y0                                                   r  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -6.174     0.021 r  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.871     0.892    io_raw
+    BUFIO_X0Y1                                                        r  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       1.431     2.323 r  io_buffer/O
+                         net (fo=2, routed)           0.294     2.618    lane/io_clk
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLK
+                         clock pessimism              0.000     2.618    
+                         clock uncertainty           -0.146     2.472    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLK_DDLY)
+                                                      0.034     2.506    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          2.506    
+                         arrival time                          -2.331    
+  -------------------------------------------------------------------
+                         slack                                  0.176    
+
+Slack (MET) :             0.324ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (falling edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Fast Process Corner)
+  Requirement:            2.083ns  (io_raw fall@2.083ns - serial rise@0.000ns)
+  Data Path Delay:        0.683ns  (logic 0.683ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -0.274ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -0.274ns = ( 1.809 - 2.083 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial rise edge)     0.000     0.000 r  
+                         input delay                  0.600     0.600    
+    U11                                               0.000     0.600 r  p (IN)
+                         net (fo=0)                   0.000     0.600    lane/p
+    U11                                                               r  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.377     0.977 r  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     0.977    lane/serial
+    IDELAY_X0Y2                                                       r  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.306     1.283 r  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     1.283    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw fall edge)     2.083     2.083 f  
+    N15                                               0.000     2.083 f  cp (IN)
+                         net (fo=0)                   0.000     2.083    cp
+    N15                                                               f  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.338     2.421 f  clock_input/O
+                         net (fo=1, routed)           0.440     2.861    serial_clk
+    MMCME2_ADV_X0Y0                                                   f  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -1.969     0.892 f  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.336     1.228    io_raw
+    BUFIO_X0Y1                                                        f  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       0.483     1.711 f  io_buffer/O
+                         net (fo=2, routed)           0.098     1.809    lane/CLKB0
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLKB  (IS_INVERTED)
+                         clock pessimism              0.000     1.809    
+                         clock uncertainty           -0.146     1.664    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLKB_DDLY)
+                                                     -0.056     1.608    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          1.608    
+                         arrival time                          -1.283    
+  -------------------------------------------------------------------
+                         slack                                  0.324    
+
+Slack (MET) :             0.324ns  (required time - arrival time)
+  Source:                 p
+                            (input port clocked by serial  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Destination:            lane/u_serdes/DDLY
+                            (falling edge-triggered cell ISERDESE2 clocked by io_raw  {rise@0.000ns fall@2.083ns period=4.167ns})
+  Path Group:             io_raw
+  Path Type:              Setup (Max at Fast Process Corner)
+  Requirement:            2.083ns  (io_raw fall@2.083ns - serial rise@0.000ns)
+  Data Path Delay:        0.683ns  (logic 0.683ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUFDS=1 IDELAYE2=1)
+  Input Delay:            0.600ns
+  Clock Path Skew:        -0.274ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -0.274ns = ( 1.809 - 2.083 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.146ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.091ns
+    Phase Error              (PE):    0.088ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock serial rise edge)     0.000     0.000 r  
+                         input delay                  0.600     0.600    
+    U11                                               0.000     0.600 f  p (IN)
+                         net (fo=0)                   0.000     0.600    lane/p
+    U11                                                               f  lane/u_ibuf/I
+    U11                  IBUFDS (Prop_ibufds_I_O)     0.377     0.977 f  lane/u_ibuf/O
+                         net (fo=1, routed)           0.000     0.977    lane/serial
+    IDELAY_X0Y2                                                       f  lane/u_delay/IDATAIN
+    IDELAY_X0Y2          IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      0.306     1.283 f  lane/u_delay/DATAOUT
+                         net (fo=1, routed)           0.000     1.283    lane/delayed
+    ILOGIC_X0Y2          ISERDESE2                                    f  lane/u_serdes/DDLY
+  -------------------------------------------------------------------    -------------------
+
+                         (clock io_raw fall edge)     2.083     2.083 f  
+    N15                                               0.000     2.083 f  cp (IN)
+                         net (fo=0)                   0.000     2.083    cp
+    N15                                                               f  clock_input/I
+    N15                  IBUFDS (Prop_ibufds_I_O)     0.338     2.421 f  clock_input/O
+                         net (fo=1, routed)           0.440     2.861    serial_clk
+    MMCME2_ADV_X0Y0                                                   f  clock_manager/CLKIN1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -1.969     0.892 f  clock_manager/CLKOUT0
+                         net (fo=2, routed)           0.336     1.228    io_raw
+    BUFIO_X0Y1                                                        f  io_buffer/I
+    BUFIO_X0Y1           BUFIO (Prop_bufio_I_O)       0.483     1.711 f  io_buffer/O
+                         net (fo=2, routed)           0.098     1.809    lane/CLKB0
+    ILOGIC_X0Y2          ISERDESE2                                    r  lane/u_serdes/CLKB  (IS_INVERTED)
+                         clock pessimism              0.000     1.809    
+                         clock uncertainty           -0.146     1.664    
+    ILOGIC_X0Y2          ISERDESE2 (Setup_iserdese2_CLKB_DDLY)
+                                                     -0.056     1.608    lane/u_serdes
+  -------------------------------------------------------------------
+                         required time                          1.608    
+                         arrival time                          -1.283    
+  -------------------------------------------------------------------
+                         slack                                  0.324    
+
+
+
+

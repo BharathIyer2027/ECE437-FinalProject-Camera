@@ -1,0 +1,68 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Thu Dec  3 18:41:37 2026
+| Host         : BharsYoga running 64-bit major release  (build 9200)
+| Command      : report_clocks -file C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/lvds_phy_repair_20261203/bufr/phase3_clocks.rpt
+| Design       : mmcm_probe
+| Device       : 7s50-csga324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock   Period(ns)  Waveform(ns)   Attributes  Sources
+ref200  5.000       {0.000 2.500}  P           {refclk}
+serial  4.167       {0.000 2.083}  P           {cp}
+fb_raw  4.167       {0.000 2.083}  P,G,A       {clock_manager/CLKFBOUT}
+io_raw  4.167       {0.391 2.474}  P,G,A       {clock_manager/CLKOUT0}
+rx_raw  12.501      {0.391 6.641}  P,G,A       {clock_manager/CLKOUT1}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : fb_raw
+Master Source       : clock_manager/CLKIN1
+Master Clock        : serial
+Multiply By         : 1
+Generated Sources   : {clock_manager/CLKFBOUT}
+
+Generated Clock     : io_raw
+Master Source       : clock_manager/CLKIN1
+Master Clock        : serial
+Edges               : {1 2 3}
+Edge Shifts(ns)     : {0.391 0.391 0.391}
+Generated Sources   : {clock_manager/CLKOUT0}
+
+Generated Clock     : rx_raw
+Master Source       : clock_manager/CLKIN1
+Master Clock        : serial
+Edges               : {1 2 3}
+Edge Shifts(ns)     : {0.391 4.558 8.725}
+Generated Sources   : {clock_manager/CLKOUT1}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+

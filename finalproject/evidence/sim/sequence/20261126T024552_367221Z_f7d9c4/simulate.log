@@ -1,0 +1,18 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -a -R -O3 -debug typical -top tb_ring_sequence -snapshot tb_ring_sequence 
+Multi-threading is on. Using 14 slave threads.
+WARNING: [XSIM 43-4443] Standalone mode does not support debug levels
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3645] port 'wr_slot_base' remains unconnected for this instance [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/sim/tb_ring_sequence.sv:7]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.CMV300_FrameRing(TIMEOUT=100000,...
+Compiling module work.tb_ring_sequence
+Built simulation snapshot tb_ring_sequence
+TB: FAIL stale frame dispatched during acquisition restart
+RESULT:     FAIL (400 drops, 32-bit ordering, restart flush)
+$finish called at time : 9150 ns : File "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/sim/tb_ring_sequence.sv" Line 44

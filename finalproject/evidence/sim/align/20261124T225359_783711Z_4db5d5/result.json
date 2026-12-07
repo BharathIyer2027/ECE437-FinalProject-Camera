@@ -1,0 +1,13 @@
+{
+  "suite": "align",
+  "passed": true,
+  "hardware_evidence": false,
+  "sources_sha256": {
+    "build.py": "56af5145dc3aa8541f78bd33509f9dac0ec22967f7895d48675d2a8368133fa4",
+    "hdl\\CMV300_WordAlign.v": "9a28d3db391c165318756f613f2a488196eedb288dc5727003a1477d54a83bef",
+    "sim\\tb_word_align.sv": "cf5d43a656e6d52ffd875c7197543f7870eb762b11b8b27f4cffeeec5a33e5b5"
+  },
+  "result": [
+    "RESULT: ALL PASS - word alignment, all 12 offsets on data/control patterns, 12846 checks, 2232 decoded words"
+  ]
+}

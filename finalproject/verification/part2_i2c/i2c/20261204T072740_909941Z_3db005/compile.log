@@ -1,0 +1,12 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v" into library work
+INFO: [VRFC 10-311] analyzing module I2C_Master
+WARNING: [VRFC 10-8426] non-net output port 'ACK_frames' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:19]
+WARNING: [VRFC 10-8426] non-net output port 'rx_data' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:20]
+WARNING: [VRFC 10-8426] non-net output port 'busy' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:21]
+WARNING: [VRFC 10-8426] non-net output port 'State' cannot be initialized at declaration in SystemVerilog mode [C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v:22]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Transmit.v" into library work
+INFO: [VRFC 10-311] analyzing module I2C_Transmit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/i2c_slave_model.v" into library work
+INFO: [VRFC 10-311] analyzing module i2c_slave_model
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_i2c_transmit.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_i2c_transmit

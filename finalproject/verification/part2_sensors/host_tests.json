@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "hardware_evidence": false,
+  "sources_sha256": {
+    "part2.py": "04b9f7aab6074d9ae988f6c57b8d69414e39960834d613176fc26dd67707270c",
+    "python\\part2_sensors.py": "d6de34397877885f10c81289651f437566cdeded5afbdbb33b19f0de4a4082b2",
+    "python\\sensor_board.py": "081ef9cc9d215dafa562ca98d223b5e0236a805ab6c794d174cbbdacadec3e16",
+    "tests\\test_lvds_calibration.py": "afe81b08bc0243225e8cc4f12e20cbfc8ef6393faff0c47066b0382ea0c7fc0e",
+    "tests\\test_part1.py": "da500540e89ef038dae0a9b873802a6d602ad964b2acb282a25cacee8e1f6c4e",
+    "tests\\test_part2_sensors.py": "dfb0b6f62e75ba72250e3b2316f257a351dd77623737a29e2e785784fc8031c0"
+  }
+}

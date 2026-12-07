@@ -1,0 +1,12 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/I2C_Master.v" into library work
+INFO: [VRFC 10-311] analyzing module I2C_Master
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Sequencer.v" into library work
+INFO: [VRFC 10-311] analyzing module Sensor_Sequencer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_TelemetryFifo.v" into library work
+INFO: [VRFC 10-311] analyzing module Sensor_TelemetryFifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Sensor_Hub.v" into library work
+INFO: [VRFC 10-311] analyzing module Sensor_Hub
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/sensor_i2c_target.sv" into library work
+INFO: [VRFC 10-311] analyzing module sensor_i2c_target
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_sensor_hub.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_sensor_hub

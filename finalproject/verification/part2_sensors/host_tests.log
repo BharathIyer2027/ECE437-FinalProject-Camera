@@ -1,0 +1,47 @@
+no LVDS tap calibration yet - running the eye scan once (build/lvds_taps.json)
+test_alignment_bootstrap_mask_and_default_all_lanes (test_lvds_calibration.CalibrationTests.test_alignment_bootstrap_mask_and_default_all_lanes) ... ok
+test_bad_snapshot_cannot_pass (test_lvds_calibration.CalibrationTests.test_bad_snapshot_cannot_pass) ... ok
+test_empty_partial_duplicate_or_invalid_lane_file_rejected_before_writes (test_lvds_calibration.CalibrationTests.test_empty_partial_duplicate_or_invalid_lane_file_rejected_before_writes) ... ok
+test_final_combined_centers_must_have_fresh_error_check (test_lvds_calibration.CalibrationTests.test_final_combined_centers_must_have_fresh_error_check) ... ok
+test_ignored_tap_load_cannot_look_like_a_wide_eye (test_lvds_calibration.CalibrationTests.test_ignored_tap_load_cannot_look_like_a_wide_eye) ... ok
+test_independent_windows_need_no_common_bootstrap_tap (test_lvds_calibration.CalibrationTests.test_independent_windows_need_no_common_bootstrap_tap) ... ok
+test_invalid_center_span_or_identity_rejected (test_lvds_calibration.CalibrationTests.test_invalid_center_span_or_identity_rejected) ... ok
+test_lane_ids_determine_loading_order (test_lvds_calibration.CalibrationTests.test_lane_ids_determine_loading_order) ... ok
+test_no_bootstrap_still_records_all_five_lanes (test_lvds_calibration.CalibrationTests.test_no_bootstrap_still_records_all_five_lanes) ... ok
+test_parameter_validation_precedes_hardware_changes (test_lvds_calibration.CalibrationTests.test_parameter_validation_precedes_hardware_changes) ... ok
+test_saved_pass_is_not_a_substitute_for_live_verification (test_lvds_calibration.CalibrationTests.test_saved_pass_is_not_a_substitute_for_live_verification) ... ok
+test_scan_releases_freeze_on_transport_exception (test_lvds_calibration.CalibrationTests.test_scan_releases_freeze_on_transport_exception) ... ok
+test_clock40_preserved_in_reused_start (test_part1.OfflineTests.test_clock40_preserved_in_reused_start) ... ok
+test_eye_interval_not_circular_and_span_not_sample_count (test_part1.OfflineTests.test_eye_interval_not_circular_and_span_not_sample_count) ... ok
+test_full_frame_packed_lane_order (test_part1.OfflineTests.test_full_frame_packed_lane_order) ... ok
+test_linear_fit_known_units (test_part1.OfflineTests.test_linear_fit_known_units) ... ok
+test_manual_read_waits_for_new_metadata_before_image (test_part1.OfflineTests.test_manual_read_waits_for_new_metadata_before_image) ... ok
+test_metadata_32bit_sequences_and_gaps (test_part1.OfflineTests.test_metadata_32bit_sequences_and_gaps) ... ok
+test_metadata_bad_magic_geometry_and_short_read (test_part1.OfflineTests.test_metadata_bad_magic_geometry_and_short_read) ... ok
+test_metadata_duplicate_rejected (test_part1.OfflineTests.test_metadata_duplicate_rejected) ... ok
+test_metadata_rollover (test_part1.OfflineTests.test_metadata_rollover) ... ok
+test_parallel_unpack_does_not_deinterleave (test_part1.OfflineTests.test_parallel_unpack_does_not_deinterleave) ... ok
+test_qe_scales_with_exposure_lux_and_gain (test_part1.OfflineTests.test_qe_scales_with_exposure_lux_and_gain) ... ok
+test_unsigned_subtraction_and_spatial_noise (test_part1.OfflineTests.test_unsigned_subtraction_and_spatial_noise) ... ok
+test_camera_cleanup_still_closes_after_stop_write_fails (test_part2_sensors.Control.test_camera_cleanup_still_closes_after_stop_write_fails) ... ok
+test_camera_start_override_cannot_hijack_i2c (test_part2_sensors.Control.test_camera_start_override_cannot_hijack_i2c) ... ok
+test_cli_failure_stops_sensors_closes_board_and_retains_error (test_part2_sensors.Control.test_cli_failure_stops_sensors_closes_board_and_retains_error) ... ok
+test_cli_rejects_invalid_duration_before_opening_hardware (test_part2_sensors.Control.test_cli_rejects_invalid_duration_before_opening_hardware) ... ok
+test_configuration_id_checks_readback_and_preserved_reserved_bits (test_part2_sensors.Control.test_configuration_id_checks_readback_and_preserved_reserved_bits) ... ok
+test_configuration_nack_is_not_accepted (test_part2_sensors.Control.test_configuration_nack_is_not_accepted) ... ok
+test_only_complete_records_are_read_and_short_read_fails (test_part2_sensors.Control.test_only_complete_records_are_read_and_short_read_fails) ... ok
+test_period_write_is_explicit_trigger_and_readback (test_part2_sensors.Control.test_period_write_is_explicit_trigger_and_readback) ... ok
+test_start_stop_and_fault_gate (test_part2_sensors.Control.test_start_stop_and_fault_gate) ... ok
+test_capacitance_retains_raw_units (test_part2_sensors.Records.test_capacitance_retains_raw_units) ... ok
+test_endianness_and_axis_order (test_part2_sensors.Records.test_endianness_and_axis_order) ... ok
+test_failure_records_do_not_become_measurements (test_part2_sensors.Records.test_failure_records_do_not_become_measurements) ... ok
+test_humidity_uses_factory_coefficients_and_signed_raw (test_part2_sensors.Records.test_humidity_uses_factory_coefficients_and_signed_raw) ... ok
+test_rates_require_thirty_seconds_and_fresh_data (test_part2_sensors.Records.test_rates_require_thirty_seconds_and_fresh_data) ... ok
+test_reject_corrupt_frame_length_version_and_padding (test_part2_sensors.Records.test_reject_corrupt_frame_length_version_and_padding) ... ok
+test_sequence_wrap_gaps_and_duplicates (test_part2_sensors.Records.test_sequence_wrap_gaps_and_duplicates) ... ok
+test_transport_word_order_and_64_bit_time (test_part2_sensors.Records.test_transport_word_order_and_64_bit_time) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 1.443s
+
+OK

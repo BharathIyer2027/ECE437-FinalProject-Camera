@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/hdl/Motor_Controller.v" into library work
+INFO: [VRFC 10-311] analyzing module Motor_Controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_motor_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_motor_controller

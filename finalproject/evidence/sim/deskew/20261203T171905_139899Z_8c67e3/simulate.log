@@ -1,0 +1,18 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -a -R -O3 -debug typical -top tb_lvds_deskew -snapshot tb_lvds_deskew 
+Multi-threading is on. Using 14 slave threads.
+WARNING: [XSIM 43-4443] Standalone mode does not support debug levels
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.CMV300_WordAlign
+Compiling module work.CMV300_LvdsDeskew
+Compiling module work.tb_deskew_arithmetic
+Compiling module work.tb_lvds_deskew
+Built simulation snapshot tb_lvds_deskew
+RESULT: ALL PASS (5232 lane comparisons, 0 errors; 1049102 arithmetic/state checks, 1048576 offset vectors)
+$finish called at time : 10491026 ns : File "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/sim/tb_lvds_deskew.sv" Line 51

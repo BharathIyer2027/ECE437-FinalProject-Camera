@@ -1,0 +1,14 @@
+{
+  "suite": "i2c_faults",
+  "passed": true,
+  "hardware_evidence": false,
+  "simulation_work_dir": "C:\\Users\\mail4\\AppData\\Local\\Temp\\ece437_i2c_faults_0kg3zg1r",
+  "sources_sha256": {
+    "build.py": "068703a46eaa25c15edeaf6650f93eef9620023a237f690b3d59f9452b1537be",
+    "hdl\\I2C_Master.v": "6e7e35f031a556bd5922d0703ff0c00d34bdb67cf3ce2f179e24bf5cb3caf07a",
+    "sim\\tb_i2c_faults.sv": "10c4406493b213b148369589ba6f2f58b96c2fd6e0dafc65502d1dcc53162b2e"
+  },
+  "result": [
+    "RESULT: ALL PASS; 1963 pin/protocol/state checks, 0 failures"
+  ]
+}

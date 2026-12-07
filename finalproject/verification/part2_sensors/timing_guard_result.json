@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "cases": 11,
+  "hardware_evidence": false,
+  "mocked_timing_and_drc": true,
+  "sources_sha256": {
+    "tests/test_timing_guard.tcl": "860a95c824437906329493e9d573e1ee923c55d85450c6b1a143ed537d3fa363",
+    "vivado/build.tcl": "7e2936608b2fd67c8368df32c4ff559fff5d6c449057469b5aa4316fcfb2b618"
+  }
+}

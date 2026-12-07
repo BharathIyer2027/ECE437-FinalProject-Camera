@@ -1,0 +1,2 @@
+TB: FAIL stale frame dispatched during acquisition restart
+RESULT:     FAIL (400 drops, 32-bit ordering, restart flush)

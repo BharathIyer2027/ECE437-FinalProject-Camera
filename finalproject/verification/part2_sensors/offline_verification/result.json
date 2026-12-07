@@ -1,0 +1,70 @@
+{
+  "hardware_evidence": false,
+  "passed": true,
+  "sources_sha256": {
+    "build.py": "6ebcfd93fd07ea738c56bc8e422bf4b593a69e3632d9bbb9618f684f62cdc4b9",
+    "hdl\\CMV300_Capture.v": "16193b3032733fe4aaad81a6674ab0f13d5eec0105084fa70a177b34ae5e4817",
+    "hdl\\CMV300_CaptureCore.v": "c05c76e65a878fd3a7a69dfd1ac254b9c8635031f85d8a2881373b3606c80840",
+    "hdl\\CMV300_Counters.v": "6ed87e5b69b0912a37d7b9cb51cdcd9f9b0a9cf924ee65140dadc6cc6b68dd48",
+    "hdl\\CMV300_Ctrl.v": "09b99186711b9452ecb166aac1a418e231dbd8bb65293f5b47544ce86a5a3db3",
+    "hdl\\CMV300_FrameMetadata.v": "37f4b3890fd8c5e182aec78a6dc26eeaea3b61639ab4d61025f8be5eb2c93540",
+    "hdl\\CMV300_FrameRing.v": "ac26a0621d20d04ceb3d93f0002a2bbe66303974d2da3178a5c8eb41d5daaa45",
+    "hdl\\CMV300_Lvds.v": "338c4be9fd2bd27e9d1327dee4fe2f45440194b925181b5e7d1f62acaa851bc8",
+    "hdl\\CMV300_LvdsCapture.v": "ab10d85484c4a661a287503be4731c676185d763cd59a2c3e4af58a0dd35c236",
+    "hdl\\CMV300_LvdsDeskew.v": "b382c4833c352e63e905de7cd1d294b656bb98db0feb268bac86f8319d494e28",
+    "hdl\\CMV300_LvdsLane.v": "512b0ae8b0c1e49126447a7151d1b940d08abab25e96b8ee9d894521162ea3b1",
+    "hdl\\CMV300_ReadDma.v": "c11635085fab3703d626fef068ee6ce12d1c6bafbc176b3e0210aa86f8db0439",
+    "hdl\\CMV300_Spi.v": "2f5edc79c9adb5c9f11f9b86edbf6e0736d9b2a4c96b35af76151cbf41e3b31c",
+    "hdl\\CMV300_Subsystem.v": "c1a7d5fee8818f544371fa651ce05bea2e6438b1dc395eea57d0c6c7230488bc",
+    "hdl\\CMV300_WordAlign.v": "9a28d3db391c165318756f613f2a488196eedb288dc5727003a1477d54a83bef",
+    "hdl\\CMV300_WriteDma.v": "a07a6f1451b8b17c6facc094db446df2adb73205edac58420f74e57976792737",
+    "hdl\\I2C_Master.v": "6408b450b20e19e789c65e0d213dbee7274a9be028bee9b65a9d018f87f01ffc",
+    "hdl\\I2C_Transmit.v": "8aad7dca2c90d8993b41c94049387edba8850149a002cab94b893d516215edab",
+    "hdl\\Sensor_Hub.v": "63c0b4a2df740db8e409a8c47ae4b90b1e077ad20ddf332912b7eaf7b431bab5",
+    "hdl\\Sensor_Sequencer.v": "d0ec2066c2f96f070317c8b61648ab34267f8779d6b301dfff655c5790a19ccb",
+    "hdl\\Sensor_TelemetryFifo.v": "bf77cdbe7782c8e30db6fafc09ca07add8714ac47e6688ee8f7fccdea37dfe34",
+    "hdl\\SensorBoard_Top.v": "4fd3df008ddcba231fb76a65437bc9063673d2fc41ad3d805584aa61ce80880a",
+    "part1.py": "65c110d3a27c9ec1f343f510640839e1b4e316d823f8b7b48d5782c722b50343",
+    "part2.py": "04b9f7aab6074d9ae988f6c57b8d69414e39960834d613176fc26dd67707270c",
+    "python\\cmv300.py": "6fcd74046002beac5dc0f4c8a9105aa79d1abd674bca6dd81d80eb422809a90f",
+    "python\\fp_api.py": "0eb7a73b228feee9fcf01f7e02b9488aea4b1258e4a69843dc8268f0f3481aa3",
+    "python\\part1_analysis.py": "6c6dbae5d598da9b54e67c150e348330397b6c53fee02c654b06935903f89a6f",
+    "python\\part1_camera.py": "3bd1b5d424351c20ebbc85e94a77aa74a1a550d30c380ea422a15357e8e38917",
+    "python\\part2_sensors.py": "d6de34397877885f10c81289651f437566cdeded5afbdbb33b19f0de4a4082b2",
+    "python\\sensor_board.py": "081ef9cc9d215dafa562ca98d223b5e0236a805ab6c794d174cbbdacadec3e16",
+    "sim\\i2c_slave_model.v": "e0e5fb7574d689626529ee20216f33f74b7d7e41483205b22995815b78c6b7ed",
+    "sim\\sensor_i2c_target.sv": "00801b8297b5cf4c1fb814517e7b2bccc8da17fa3b12874ecaf7af48dfb21b89",
+    "sim\\tb_frame_metadata.sv": "47096bc33771561f46d403e364fd17e461c22e405d3c0fbb00de00212455b751",
+    "sim\\tb_i2c_faults.sv": "10c4406493b213b148369589ba6f2f58b96c2fd6e0dafc65502d1dcc53162b2e",
+    "sim\\tb_i2c_transmit.v": "8110996461413055975f7d5fb3c2292641c31466e7353059e34ab8e08dfd2557",
+    "sim\\tb_lab10.v": "fdbc3f19892eb120a9288f8557aa1c875cb6dc609744c63cc1056657a7f177c0",
+    "sim\\tb_lvds_capture.sv": "1dcb9adf983583b67304d724ebe3e977231cc528c26cb2a8980ea5ee1e54c5ea",
+    "sim\\tb_lvds_deskew.sv": "9eac82b517f10e574656a5016d2ce55eb7db3c1c7c59e880b5aba29641c561dc",
+    "sim\\tb_lvds_system.sv": "00439c66953398883321f65d0749542af9fcef4f0fac5dfe1193f4327e8eb996",
+    "sim\\tb_ring_sequence.sv": "35bca36282437ac74247cf47aed2562928c9684faa24f2dada9b6c56ccfecabb",
+    "sim\\tb_sensor_hub.sv": "ca64d889ed8ddec43bb9843bd5fcb6f6b8deeaa9213f9c3b55565f6525dc5b6f",
+    "sim\\tb_word_align.sv": "cf5d43a656e6d52ffd875c7197543f7870eb762b11b8b27f4cffeeec5a33e5b5",
+    "tests\\test_lvds_calibration.py": "afe81b08bc0243225e8cc4f12e20cbfc8ef6393faff0c47066b0382ea0c7fc0e",
+    "tests\\test_part1.py": "da500540e89ef038dae0a9b873802a6d602ad964b2acb282a25cacee8e1f6c4e",
+    "tests\\test_part2_sensors.py": "dfb0b6f62e75ba72250e3b2316f257a351dd77623737a29e2e785784fc8031c0",
+    "verify.py": "c56173c116896c0cec2fd0c1aee3b29f058cff4f006132c1108ad518ee209b99"
+  },
+  "steps": [
+    {
+      "name": "host_tests",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_analysis",
+      "returncode": 0
+    },
+    {
+      "name": "cli_help",
+      "returncode": 0
+    },
+    {
+      "name": "part2_cli_help",
+      "returncode": 0
+    }
+  ]
+}

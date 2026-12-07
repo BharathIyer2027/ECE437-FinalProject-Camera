@@ -1,0 +1,74 @@
+{
+  "hardware_evidence": false,
+  "target_board_timing_closed": false,
+  "remaining_blocker": "LVDS serial-input hold; target part unavailable locally",
+  "changed_files": [
+    "hdl/CMV300_LvdsDeskew.v",
+    "sim/tb_lvds_deskew.sv",
+    "build.py",
+    "vivado/build.tcl",
+    "vivado/report_lvds_timing.tcl",
+    "vivado/inspect_lvds_run.tcl",
+    "tests/test_timing_guard.tcl",
+    "FINAL_PROJECT_LEARNING_NOTES.md",
+    "LVDS_DEBUG_NOTES.md"
+  ],
+  "rtl_suites": [
+    {
+      "suite": "align",
+      "result": [
+        "RESULT: ALL PASS - word alignment, all 12 offsets on data/control patterns, 12846 checks, 2232 decoded words"
+      ],
+      "evidence": "build/sim/align/20261203T172001_491825Z_f56494/result.json"
+    },
+    {
+      "suite": "capture",
+      "result": [
+        "RESULT: ALL PASS - LVDS capture, 422601 checks, 81687 payloads, 4 EOF tokens"
+      ],
+      "evidence": "build/sim/capture/20261203T172013_633384Z_ce715d/result.json"
+    },
+    {
+      "suite": "deskew",
+      "result": [
+        "RESULT: ALL PASS (5232 lane comparisons, 0 errors; 1049102 arithmetic/state checks, 1048576 offset vectors)"
+      ],
+      "evidence": "build/sim/deskew/20261203T172027_130800Z_5c20f7/result.json"
+    },
+    {
+      "suite": "metadata",
+      "result": [
+        "RESULT: ALL PASS (1200 record-word checks; overflow latch tested)"
+      ],
+      "evidence": "build/sim/metadata/20261203T172141_497525Z_306e00/result.json"
+    },
+    {
+      "suite": "sequence",
+      "result": [
+        "RESULT: ALL PASS (400 drops, 32-bit ordering, restart flush)"
+      ],
+      "evidence": "build/sim/sequence/20261203T172236_934103Z_7e8e65/result.json"
+    },
+    {
+      "suite": "packer",
+      "result": [
+        "RESULT: ALL PASS - packer contract, 335378 cycles checked, 79056 full-frame entries"
+      ],
+      "evidence": "build/sim/packer/20261203T172310_733446Z_e3003f/result.json"
+    },
+    {
+      "suite": "parallel",
+      "result": [
+        "TB: finished (parallel build), 0 failure(s)  ->  RESULT: ALL PASS"
+      ],
+      "evidence": "build/sim/parallel/20261203T172328_108322Z_4ee680/result.json"
+    },
+    {
+      "suite": "lvds",
+      "result": [
+        "RESULT: ALL PASS (0 failures)"
+      ],
+      "evidence": "build/sim/lvds/20261203T172927_425129Z_6c0ac5/result.json"
+    }
+  ]
+}

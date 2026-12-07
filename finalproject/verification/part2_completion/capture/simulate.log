@@ -1,0 +1,16 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe -a -R -O3 -debug typical -top tb_lvds_capture -snapshot tb_lvds_capture 
+Multi-threading is on. Using 14 slave threads.
+WARNING: [XSIM 43-4443] Standalone mode does not support debug levels
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.CMV300_LvdsCapture
+Compiling module work.tb_lvds_capture
+Built simulation snapshot tb_lvds_capture
+RESULT: ALL PASS - LVDS capture, 422601 checks, 81687 payloads, 4 EOF tokens
+$finish called at time : 1066094750 ps : File "C:/Users/mail4/OneDrive/Desktop/School/ece437/FinalProject/build/part2/finalproject/sim/tb_lvds_capture.sv" Line 143

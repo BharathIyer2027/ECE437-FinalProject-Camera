@@ -1,0 +1,35 @@
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado.
+source {C:\Users\mail4\OneDrive\Desktop\School\ece437\FinalProject\vivado\check_environment.tcl}
+# set check_root [file normalize "[file dirname [info script]]/.."]
+# set check_part "xc7a75tfgg484-1"
+# set check_ip "$check_root/ExternalFiles/Lab9_SensorBoard_CMV300/SensorBoard_CMV300/opalkelly/ip_repos/FrontPanel-Vivado-IP-Dist-v1.0.6/FrontPanel-Subsystem-v1.0.6"
+# if {[info exists ::env(FRONTPANEL_IP_REPO)]} {
+#     set check_ip [file normalize $::env(FRONTPANEL_IP_REPO)]
+# }
+# set check_ok 1
+# puts "Vivado: [version -short]"
+Vivado: 2022.2
+# if {[llength [get_parts -quiet $check_part]] == 0} {
+#     puts "CHECK FAIL: $check_part is unavailable. Add Artix-7 device support to build for this board."
+#     set check_ok 0
+# } else { puts "CHECK PASS: target $check_part is installed" }
+CHECK FAIL: xc7a75tfgg484-1 is unavailable. Add Artix-7 device support to build for this board.
+# foreach input [list "$check_ip/component.xml" "$check_root/vivado/mig_xem7310_a75.prj" \
+#                    "$check_root/constraints/xem7310_parallel.xdc" "$check_root/constraints/sensor_board.xdc" \
+#                    "$check_root/constraints/xem7310_lvds.xdc" "$check_root/constraints/sensor_board_lvds.xdc"] {
+#     if {![file exists $input]} { puts "CHECK FAIL: missing $input"; set check_ok 0 }
+# }
+# if {!$check_ok} { error "Build prerequisites incomplete; no project was created or deleted." }
+Build prerequisites incomplete; no project was created or deleted.
+    while executing
+"error "Build prerequisites incomplete; no project was created or deleted." "
+    invoked from within
+"if {!$check_ok} { error "Build prerequisites incomplete; no project was created or deleted." }"
+    (file "C:\Users\mail4\OneDrive\Desktop\School\ece437\FinalProject\vivado\check_environment.tcl" line 19)
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 11:17:03 2026...

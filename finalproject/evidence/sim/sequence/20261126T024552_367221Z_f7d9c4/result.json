@@ -1,0 +1,11 @@
+{
+  "suite": "sequence",
+  "passed": false,
+  "hardware_evidence": false,
+  "sources_sha256": {
+    "build.py": "0c3780a7598715bd73b22e99f3229eb972f91fdb0dd12c5d3d138e727cba9cf6",
+    "hdl\\CMV300_FrameRing.v": "a0a20f23400043b868032cb48351c050350322aeb95efd5705930e688b19586d",
+    "sim\\tb_ring_sequence.sv": "35bca36282437ac74247cf47aed2562928c9684faa24f2dada9b6c56ccfecabb"
+  },
+  "error": "Missing clean testbench PASS; inspect C:\\Users\\mail4\\OneDrive\\Desktop\\School\\ece437\\FinalProject\\build\\sim\\sequence\\20261126T024552_367221Z_f7d9c4\\simulate.log"
+}

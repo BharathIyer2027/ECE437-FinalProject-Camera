@@ -1,0 +1,53 @@
+{
+  "hardware_evidence": false,
+  "passed": true,
+  "sources_sha256": {
+    "build.py": "826af62ae4a3634295864bfefcb3c723f817761ed1a1585ea2b9d2b711b97100",
+    "hdl\\CMV300_Capture.v": "16193b3032733fe4aaad81a6674ab0f13d5eec0105084fa70a177b34ae5e4817",
+    "hdl\\CMV300_CaptureCore.v": "c05c76e65a878fd3a7a69dfd1ac254b9c8635031f85d8a2881373b3606c80840",
+    "hdl\\CMV300_Counters.v": "6ed87e5b69b0912a37d7b9cb51cdcd9f9b0a9cf924ee65140dadc6cc6b68dd48",
+    "hdl\\CMV300_Ctrl.v": "09b99186711b9452ecb166aac1a418e231dbd8bb65293f5b47544ce86a5a3db3",
+    "hdl\\CMV300_FrameMetadata.v": "37f4b3890fd8c5e182aec78a6dc26eeaea3b61639ab4d61025f8be5eb2c93540",
+    "hdl\\CMV300_FrameRing.v": "ac26a0621d20d04ceb3d93f0002a2bbe66303974d2da3178a5c8eb41d5daaa45",
+    "hdl\\CMV300_Lvds.v": "338c4be9fd2bd27e9d1327dee4fe2f45440194b925181b5e7d1f62acaa851bc8",
+    "hdl\\CMV300_LvdsCapture.v": "ab10d85484c4a661a287503be4731c676185d763cd59a2c3e4af58a0dd35c236",
+    "hdl\\CMV300_LvdsDeskew.v": "b382c4833c352e63e905de7cd1d294b656bb98db0feb268bac86f8319d494e28",
+    "hdl\\CMV300_LvdsLane.v": "512b0ae8b0c1e49126447a7151d1b940d08abab25e96b8ee9d894521162ea3b1",
+    "hdl\\CMV300_ReadDma.v": "c11635085fab3703d626fef068ee6ce12d1c6bafbc176b3e0210aa86f8db0439",
+    "hdl\\CMV300_Spi.v": "2f5edc79c9adb5c9f11f9b86edbf6e0736d9b2a4c96b35af76151cbf41e3b31c",
+    "hdl\\CMV300_Subsystem.v": "c1a7d5fee8818f544371fa651ce05bea2e6438b1dc395eea57d0c6c7230488bc",
+    "hdl\\CMV300_WordAlign.v": "9a28d3db391c165318756f613f2a488196eedb288dc5727003a1477d54a83bef",
+    "hdl\\CMV300_WriteDma.v": "a07a6f1451b8b17c6facc094db446df2adb73205edac58420f74e57976792737",
+    "hdl\\I2C_Transmit.v": "338028d9bc5d9006a7c176d79c5fb1a9cb851191e684de19e3f61dd5498bbf94",
+    "hdl\\SensorBoard_Top.v": "f13700255aa295ec2bfbd5be06348ee7a866b74160e7c0df4c228151f3cb6115",
+    "part1.py": "0bda82d7677c71f7b93d7730b5d6c9aa41243694ab617b6e99c5441953c72f02",
+    "python\\cmv300.py": "6fcd74046002beac5dc0f4c8a9105aa79d1abd674bca6dd81d80eb422809a90f",
+    "python\\fp_api.py": "0eb7a73b228feee9fcf01f7e02b9488aea4b1258e4a69843dc8268f0f3481aa3",
+    "python\\part1_analysis.py": "6c6dbae5d598da9b54e67c150e348330397b6c53fee02c654b06935903f89a6f",
+    "python\\part1_camera.py": "21707761d590cc5f7b29d3c3da7be80635806f1892faeba8eddd4173832c6251",
+    "python\\sensor_board.py": "40deb2cef8cb1d852322e86255ceec47246a19366808cac21662a40104f82b57",
+    "sim\\tb_frame_metadata.sv": "47096bc33771561f46d403e364fd17e461c22e405d3c0fbb00de00212455b751",
+    "sim\\tb_lab10.v": "fdbc3f19892eb120a9288f8557aa1c875cb6dc609744c63cc1056657a7f177c0",
+    "sim\\tb_lvds_capture.sv": "1dcb9adf983583b67304d724ebe3e977231cc528c26cb2a8980ea5ee1e54c5ea",
+    "sim\\tb_lvds_deskew.sv": "9eac82b517f10e574656a5016d2ce55eb7db3c1c7c59e880b5aba29641c561dc",
+    "sim\\tb_lvds_system.sv": "00439c66953398883321f65d0749542af9fcef4f0fac5dfe1193f4327e8eb996",
+    "sim\\tb_ring_sequence.sv": "35bca36282437ac74247cf47aed2562928c9684faa24f2dada9b6c56ccfecabb",
+    "sim\\tb_word_align.sv": "cf5d43a656e6d52ffd875c7197543f7870eb762b11b8b27f4cffeeec5a33e5b5",
+    "tests\\test_part1.py": "da500540e89ef038dae0a9b873802a6d602ad964b2acb282a25cacee8e1f6c4e",
+    "verify.py": "37d7691958c3d7fd70c83fc2d9656d309926e661a99fdb8f54d67e4b8e0601f8"
+  },
+  "steps": [
+    {
+      "name": "host_tests",
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_analysis",
+      "returncode": 0
+    },
+    {
+      "name": "cli_help",
+      "returncode": 0
+    }
+  ]
+}

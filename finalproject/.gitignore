@@ -1,0 +1,19 @@
+build/
+measurements/
+.pythondeps/
+__pycache__/
+*.pyc
+.venv/
+venv/
+tmp/
+.Xil/
+.DS_Store
+*.log
+*.jou
+*.pb
+*.wdb
+*.dcp
+*.bit
+# Retain selected verification logs in the published evidence bundle.
+!evidence/**/*.log
+!verification/**/*.log
