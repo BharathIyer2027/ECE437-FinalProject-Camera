@@ -10,4 +10,4 @@ python .\build.py --sim all
 python .\verify.py
 ```
 
-The Part 2B controller adapts the friend ZIP's DHB1 DC motor PWM/EN/DIR pattern to the existing FrontPanel and A5 event interfaces. Focused tests verify logic and digital protocol only. They do not prove an Artix-7 bitstream, LVDS timing closure, PMOD/cable continuity, electrical safety, motor motion, or tracking success. See `docs/PART2_LAB_GUIDE.md`, `docs/PART2_INTERFACE.md`, `PART2_CHECKLIST.md`, and `FINAL_PROJECT_LEARNING_NOTES.md` before lab validation.
+The Part 2B controller adapts the friend ZIP's DHB1 DC motor PWM/EN/DIR pattern to the existing FrontPanel and A5 event interfaces. Focused tests verify logic and digital protocol only. They do not prove an Artix-7 bitstream, LVDS timing closure, PMOD/cable continuity, electrical safety, motor motion, or tracking success. See `FPGA_LAB_HANDOFF.md`, `docs/PART2_LAB_GUIDE.md`, `docs/PART2_INTERFACE.md`, `PART2_CHECKLIST.md`, and `FINAL_PROJECT_LEARNING_NOTES.md` before lab validation.

@@ -1,8 +1,8 @@
 # ECE437 final project
 
-**Part 2 implementation:** two-bus sensor scheduling/telemetry, camera frame markers, and a Part 2B DC-motor PWM/watchdog controller with host target tracking are implemented and focused-simulated. The controller follows the PWM/EN/DIR pattern and host tracking approach in the newly supplied friend ZIP; this verifies digital behavior only. Start with the [Part 2 lab guide](docs/PART2_LAB_GUIDE.md), [interface](docs/PART2_INTERFACE.md), [checklist](PART2_CHECKLIST.md), and [Part 2 folder](part2/README.md). Physical wiring, motor response, tracking quality, target-board build/timing, and Part 1 LVDS timing closure remain to be tested.
+**Part 2 implementation:** two-bus sensor scheduling/telemetry, camera frame markers, and a Part 2B DC-motor PWM/watchdog controller with host target tracking are implemented and focused-simulated. This establishes digital behavior only. Start with the [FPGA lab handoff](FPGA_LAB_HANDOFF.md), [learning notes](FINAL_PROJECT_LEARNING_NOTES.md), [Part 2 lab guide](docs/PART2_LAB_GUIDE.md), [interface](docs/PART2_INTERFACE.md), and [checklist](PART2_CHECKLIST.md). Physical wiring, motor response, tracking quality, target-board build/timing, and Part 1 LVDS timing closure remain to be tested.
 
-Start with [the nine-item demo walkthrough](FINAL_PROJECT_LEARNING_NOTES.md#25-nine-item-demo-walkthrough-november-28-2026), then follow [the lab checklist](PART1_SATURDAY.md). Detailed implementation and verification are in learning notes section 24.
+The dated learning notes explain the data flow, clocks, register contracts, implementation choices, test evidence and remaining physical work. Use the lab handoff for an ordered FPGA bring-up.
 
 Part 1 source and offline tests are implemented. Both full-frame LVDS integration and the parallel regression passed. **The actual Part 1 bitstream/timing reports, measured eye, 30-second throughput/drop test, cross-port images and camera characterization still require board evidence in this checkout. You report that a recent committed version generated a bitstream and is being tested.**
 
@@ -10,11 +10,11 @@ Part 1 source and offline tests are implemented. Both full-frame LVDS integratio
 
 ## Get the lab copy
 
-From a short local parent directory (for example `C:\ece437-work`), clone the repository's main branch:
+From a short local parent directory (for example `C:\ece437-work`), clone this published repository's main branch:
 
 ```text
-git clone --config core.longpaths=true --single-branch --branch main https://github.com/shl1411/ECE437.git
-cd ECE437/finalproject
+git clone --config core.longpaths=true --single-branch --branch main https://github.com/BharathIyer2027/ECE437-FinalProject-Camera.git
+cd ECE437-FinalProject-Camera/finalproject
 ```
 
 If you already have the repository, check `git status` and preserve lab changes, then run `git switch main; git pull --ff-only origin main` and enter `finalproject`. Windows long-path support may be needed for the nested vendor references; a short checkout path helps.
@@ -62,7 +62,7 @@ The included Lab 9 FrontPanel **Vivado IP sources** and MIG configuration are FP
 - `hdl/`, `constraints/`, `vivado/`: final-project RTL, pin/timing constraints and build integration.
 - `python/`, `part1.py`: SPI/USB helpers, LVDS calibration/acquisition and characterization tools.
 - `sim/`, `tests/`, `verify.py`: reproducible RTL and offline Python checks. `verify.py --rtl` reruns all RTL suites and can take tens of minutes.
-- `FINAL_PROJECT_LEARNING_NOTES.md`, `PART1_SATURDAY.md`: study guide, evidence and bench procedure.
+- `FINAL_PROJECT_LEARNING_NOTES.md`, `FPGA_LAB_HANDOFF.md`, `PART1_SATURDAY.md`: study guide, evidence and bench procedure.
 - `LVDS_DEBUG_NOTES.md`: current LVDS timing/calibration status, test results and lab diagnostic commands.
 - `ExternalFiles/` and root PDFs/slides: original source/reference material, retaining existing paths.
 - `evidence/`: selected original test logs/results and explicitly synthetic analysis fixtures. See its README for the mapping from historical `build/...` paths.
